@@ -169,7 +169,6 @@
 +.ihappystudio.com
 +.imqq.com
 +.imweb.io
-+.in.th
 +.intltencentcos.com
 +.iot-tencent.com
 +.isd.com
@@ -196,6 +195,7 @@
 +.kugouyouth.com
 +.kuwo.cn
 +.labycore.cn
++.levelinfinite.com
 +.lrts.me
 +.ludosuperstar.cn
 +.ludoworld.net
@@ -222,6 +222,7 @@
 +.nagcloudcs.com
 +.nextstudios.com
 +.nextworkshop.net
++.nikke-en.com
 +.onexmail.com
 +.openapp.run
 +.openmidas.com
@@ -413,6 +414,7 @@
 +.tencent.design
 +.tencent.net
 +.tencent.net.cn
++.tencentads.com
 +.tencentapps.com
 +.tencentbyod.com
 +.tencentcdb.cn
@@ -442,6 +444,7 @@
 +.tencentdms.com
 +.tencenteiam.com
 +.tencentelasticsearch.com
++.tencentgames.com
 +.tencentid.com
 +.tencentidentity.com
 +.tencentmiying.com
@@ -457,6 +460,7 @@
 +.tendis.net
 +.tengmed.com
 +.tenpay.com
++.tenpayglobal.com
 +.testjrzk.net.cn
 +.testmeet.cn
 +.testwaf.com
@@ -512,6 +516,8 @@
 +.weixinsxy.com
 +.weiyun.com
 +.werepository.com.cn
++.wesure.cn
++.wesure100.com
 +.wetv.vip
 +.wetvinfo.com
 +.weui.io

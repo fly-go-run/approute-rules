@@ -104,6 +104,7 @@
 +.18comic-god.xyz
 +.18comic.cc
 +.18comic.company
++.18comic.ink
 +.18comic.org
 +.18comic.vip
 +.18commic.com
@@ -304,7 +305,6 @@
 +.3xxx.pro
 +.4008-517-517.cn
 +.40momporntube.com
-+.40shopping.com
 +.40somethingmag.com
 +.41maonn.com
 +.444.coffee
@@ -355,6 +355,7 @@
 +.51lieqi.com
 +.51luoli.info
 +.51mh.app
++.51papaya.com
 +.51pincha.cc
 +.51tuqiang.com
 +.520aa.tv
@@ -563,7 +564,6 @@
 +.aadrm.com
 +.aaex.uk
 +.aalah.me
-+.aanaan.com
 +.aapl.tw
 +.aaplimg.com
 +.aave.com
@@ -687,6 +687,7 @@
 +.addthiscdn.com
 +.addthisedge.com
 +.addtoany.com
++.addtodropbox.com
 +.adelaidenow.com.au
 +.adfox.ru
 +.adgoogle.net
@@ -926,7 +927,6 @@
 +.adwords.com
 +.adwordsexpress.com
 +.adx.promo
-+.aeasyshop.com
 +.aebn.com
 +.aecexcellence.com
 +.aerogard.com.au
@@ -1084,7 +1084,6 @@
 +.airiti.com
 +.airitilibrary.com
 +.airmax360.com
-+.airmay.com
 +.airport-gov-cn.com
 +.airport.brussels
 +.airport.com
@@ -1144,7 +1143,6 @@
 +.aizyk.xyz
 +.ajplus.net
 +.ajsjx.com
-+.ajtalk.com
 +.ak1.net
 +.aka-ai.com
 +.aka-ai.net
@@ -1260,6 +1258,7 @@
 +.alibabacloud.com.my
 +.alibabacloud.com.sg
 +.alibabacloud.com.tw
++.alibabacloudsso.com
 +.alicloud.com
 +.alienware.ae
 +.alienware.at
@@ -1682,7 +1681,6 @@
 +.ankiweb.net
 +.anm.co.uk
 +.annamilk.com
-+.annstores.net
 +.annualpelvicexam.com
 +.annualreviews.org
 +.anon-v.com
@@ -1718,7 +1716,6 @@
 +.aoaou.iillii.net
 +.aoc.cat
 +.aodahl.com
-+.aokwholesale.net
 +.aolcdn.com
 +.aomedia.org
 +.aorus.com
@@ -2211,6 +2208,7 @@
 +.artel.watch
 +.arteldoc.com
 +.arteldoc.tv
++.artificialanalysis.ai
 +.artixlinux.org
 +.artnudegalleries.com
 +.artoferotica.info
@@ -2837,7 +2835,6 @@
 +.badteenspunished.com
 +.badvirtue.com
 +.baeb.com
-+.bag-glasses1.com
 +.bahamut.com.tw
 +.bai29.xyz
 +.baicaonetwork.com
@@ -2856,7 +2853,6 @@
 +.bandag.cc
 +.bandag.com
 +.bandcamp.com
-+.bandgirlz.com
 +.bandpage.com
 +.bandwagonhost.com
 +.bang-dream.com
@@ -2921,7 +2917,6 @@
 +.battlefrontii.com
 +.battlelog.com
 +.battleye.com
-+.baxsound.com
 +.bayareabmw.com
 +.bayvoice.net
 +.bazel.build
@@ -2940,7 +2935,6 @@
 +.bbcpersian.com
 +.bbcpornonly.com
 +.bbcverticals.com
-+.bbestmall.com
 +.bbg.gov
 +.bbgevent.com
 +.bbgwatch.com
@@ -3276,12 +3270,12 @@
 +.beget.cloud
 +.beget.com
 +.beget.de
++.beget.email
 +.beget.hosting
 +.beget.pro
 +.beget.ru
 +.beget.tech
 +.begetcdn.cloud
-+.begin-trade.com
 +.behance.net
 +.behindthescreenz.com
 +.beibao.cn
@@ -3462,7 +3456,6 @@
 +.bigtitvenera.com
 +.bigtopsites.com
 +.biguz.net
-+.biitii.com
 +.bijukujo.club
 +.bikaa.xyz
 +.bikac.xyz
@@ -3539,6 +3532,7 @@
 +.bingoporno.com
 +.bingparachute.com
 +.bingsandbox.com
++.bingstatic.com
 +.bingvisualsearch.com
 +.bingworld.com
 +.bingx.com
@@ -3744,7 +3738,6 @@
 +.bloombergtv.mn
 +.bloombergvault.com
 +.bloombergview.com
-+.bloommicroventures.com
 +.bloomsburycollections.com
 +.bloomsburydesignlibrary.com
 +.blowjobit.com
@@ -3776,6 +3769,7 @@
 +.bmia.org
 +.bmj.com
 +.bml.info
++.bmonkeys.net
 +.bmw
 +.bmw-abudhabi.com
 +.bmw-adventskalender.com
@@ -4197,6 +4191,7 @@
 +.bokep.net
 +.bokepseks.org
 +.bokepvidz.com
++.boldgrid.com
 +.bollywoodlife.com
 +.boltdns.net
 +.bondagecomixxx.net
@@ -4225,7 +4220,6 @@
 +.bookmark.xxx
 +.bookmate.ru
 +.bookmybridgestonetyre.com
-+.bookonsky.net
 +.books.com.tw
 +.booksc.eu
 +.booksc.me
@@ -4259,7 +4253,6 @@
 +.bosharso.net
 +.boslife.biz
 +.boslife.net
-+.bossae.com
 +.bossagency.co.uk
 +.boswp.com
 +.botframework.com
@@ -4303,11 +4296,7 @@
 +.braintreeps.com
 +.branchportal.com
 +.brand-protection-team.com
-+.brandeasygo.com
-+.brandelectronic.com
 +.brandporno.com
-+.brandproducts1688.com
-+.brands098.com
 +.brantect.com
 +.brasilincesto.com
 +.brasiltudoliberado.com
@@ -4319,6 +4308,7 @@
 +.bravoteens.com
 +.bravotube.net
 +.bravotube.tv
++.bravotv.com
 +.brawlstars.com
 +.brawlstarsgame.com
 +.brazilpartneruniversity.com
@@ -4496,7 +4486,6 @@
 +.businessinsider.nl
 +.businessinsider.sg
 +.businesstoday.com.tw
-+.businesswebwise.com
 +.businessweek.com
 +.businessweekly.com.tw
 +.businessweekmag.com
@@ -4515,7 +4504,6 @@
 +.bustyoldsluts.com
 +.bustysammieblack.com
 +.busybox.net
-+.buy-from-shanghai.com
 +.buyaapl.com
 +.buyaapl.net
 +.buyaltera.com
@@ -4545,8 +4533,6 @@
 +.buypass.no
 +.buypass.se
 +.buyservices.com
-+.buyshoponly.com
-+.buzzardflapper.com
 +.buzzav.com
 +.buzzsprout.com
 +.bvdinfo.com
@@ -4567,6 +4553,9 @@
 +.bybit.biz
 +.bybit.cloud
 +.bybit.com
++.bybit.eu
++.bybit.kz
++.bybit.org
 +.bybitglobal.com
 +.bycbe.com
 +.bycsi.com
@@ -4594,6 +4583,7 @@
 +.cableav.xyz
 +.cabletv.com.hk
 +.cabletvdirectv.com
++.cachix.org
 +.cad-mep.com
 +.cadcamsystemsinc.com
 +.cadduct.com
@@ -5039,8 +5029,6 @@
 +.cheapestbeatsdrdre.com
 +.cheapheadphonesland.com
 +.cheapheadphonessale.com
-+.cheapheadsetmall.com
-+.cheapheadsetshop.com
 +.cheapmonsterbeatsbydrdre.com
 +.cheapmonsterbeatsheadsets.com
 +.cheapmonsterbeatssale.com
@@ -5050,10 +5038,7 @@
 +.cheapnikedunks.com
 +.cheapnikeoutlet.com
 +.cheapsalemonster.com
-+.cheapshoesvip.com
-+.cheapwireless04.com
 +.cheapwirelessbeats.com
-+.cheerwholesale.us
 +.chef.io
 +.chegg.com
 +.cheggcdn.com
@@ -5082,7 +5067,6 @@
 +.chickstagram.com
 +.chickteases.com
 +.chid.com.mm
-+.chihair-straightener.com
 +.chii.in
 +.chikiporn.com
 +.chikubank.co.jp
@@ -5091,7 +5075,6 @@
 +.china-autodesk.com
 +.china-facebook.com
 +.chinaaffairs.org
-+.chinaclothesstore.com
 +.chinacloud-mobile.cn
 +.chinacloudapi.cn
 +.chinacloudapp.cn
@@ -5150,7 +5133,6 @@
 +.cian.ru
 +.cian.site
 +.ciangroup.ru
-+.ciattackers.com
 +.cibank.ru
 +.cici.com
 +.ciciai.com
@@ -5270,6 +5252,7 @@
 +.clickedu.co.uk
 +.client-update.queniuqe.com
 +.climate-server.com
++.cline.bot
 +.clinical-videos.com
 +.clinicalkey.com
 +.clip16.com
@@ -5361,6 +5344,7 @@
 +.cloudproxy.app
 +.cloudrobotics.com
 +.cloudvolumes.com
++.cloudwp.dev
 +.cloudyzgirl.com
 +.cloupia.com
 +.cloupia.net
@@ -5374,7 +5358,6 @@
 +.clusterconnection.com
 +.clzz2.xyz
 +.cm.expert
-+.cmhalq.com
 +.cmmedia.com.tw
 +.cmpaas.com
 +.cmrbank.ru
@@ -5382,6 +5365,7 @@
 +.cmu.edu
 +.cna.com.tw
 +.cnbc.com
++.cnbccouncils.com
 +.cnbcfm.com
 +.cnbeta.com
 +.cnbeta.com.tw
@@ -5405,7 +5389,6 @@
 +.cnnmoneystream.com
 +.cnnpolitics.com
 +.cnpmjs.org
-+.cnshopin.com
 +.cnyes.com
 +.cnzjp.xyz
 +.coalmetbank.ru
@@ -5490,6 +5473,7 @@
 +.comixzilla.com
 +.comm-verse.com
 +.commandandconquer.com
++.commandcode.ai
 +.comments.app
 +.commerceos.com
 +.commerzbank.ru
@@ -5540,6 +5524,7 @@
 +.contechacademy.com
 +.contentful.com
 +.contest.com
++.context7.com
 +.convrgencegame.com
 +.cookiebot.com
 +.cookiechoices.org
@@ -5618,7 +5603,6 @@
 +.cpedge.com
 +.cplsb.ru
 +.cpz.to
-+.cqcorea.com
 +.crabporn.com
 +.craftifyx.com
 +.craigslist.org
@@ -5723,7 +5707,6 @@
 +.cuckwatchingwife.com
 +.cuckwimp.com
 +.cuebic.biz
-+.cuffiesaldi.com
 +.cuhk.hk
 +.cuinc.oen.tw
 +.cuinc.tw
@@ -5788,6 +5771,7 @@
 +.cybertrust.ne.jp
 +.cyberx.com
 +.cygames.co.jp
++.cygames.com
 +.cygames.jp
 +.cygwin.com
 +.cylink.pro
@@ -5844,7 +5828,6 @@
 +.dandanplay.com
 +.dandanplay.net
 +.dandanzan.cc
-+.danemarket.com
 +.danmarkbeatsbydrdre.com
 +.danskpornofilm.com
 +.dansmovies.com
@@ -5867,6 +5850,7 @@
 +.darwinsource.org
 +.darwinsourcecode.com
 +.dasaob.online
++.dash.ai
 +.dashlane.com
 +.dashly.app
 +.dashly.help
@@ -5938,6 +5922,7 @@
 +.deasians.com
 +.debank.com
 +.debian.org
++.debot.ai
 +.debug.com
 +.debugproject.com
 +.decentr.net
@@ -6191,7 +6176,6 @@
 +.desktopmovies.net
 +.desktopmovies.org
 +.destinationbim.com
-+.detaliczny.com
 +.detentiongirls.com
 +.detodosparatodos.org
 +.detpress.com
@@ -6584,6 +6568,7 @@
 +.docs.new
 +.docs.rs
 +.docs.rw
++.docsend.com
 +.doctor-videos.com
 +.documentforce.com
 +.dodgersexcartoons.com
@@ -6757,12 +6742,15 @@
 +.dropboxapi.com
 +.dropboxbusiness.com
 +.dropboxcaptcha.com
++.dropboxexperiment.com
 +.dropboxforum.com
 +.dropboxforums.com
 +.dropboxinsiders.com
++.dropboxlegal.com
 +.dropboxmail.com
 +.dropboxpartners.com
 +.dropboxstatic.com
++.dropboxteam.com
 +.dropboxusercontent.com
 +.drpc.org
 +.drtuber.com
@@ -6795,7 +6783,6 @@
 +.dsyiren.com
 +.dtci.co
 +.dtci.technology
-+.dtsell.com
 +.dtv2009offers.com
 +.dtvce.com
 +.dualeotruyen1s.com
@@ -6964,7 +6951,6 @@
 +.eanordic.com
 +.eaplay.com
 +.earngeek.com
-+.earphonescheapest.com
 +.earpod.net
 +.earthdell.com
 +.easic.com
@@ -7196,7 +7182,6 @@
 +.ebsco.com
 +.ebscohost.com
 +.ebuyer.com
-+.ebuyheadphones.com
 +.ecbsn.com
 +.ecchinohentai.ru
 +.ecert.gov.hk
@@ -7283,6 +7268,7 @@
 +.elephanttubenew.com
 +.elevenlabs.com
 +.elevenlabs.io
++.elevenlabsusercontent.com
 +.elgaronline.com
 +.elifesciences.org
 +.eligens.cl
@@ -7593,7 +7579,6 @@
 +.estudio360.com.co
 +.estudiopenthouse.com
 +.etbc.com.hk
-+.etheadphones.com
 +.ethereum.foundation
 +.ethereum.org
 +.etherscan.io
@@ -7997,7 +7982,6 @@
 +.familyswap.xxx
 +.famima.vn
 +.famitsu.com
-+.famosascalvas.com
 +.famous-nudes.com
 +.famousinternetgirls.com
 +.famousinternetgirlsgalleries.com
@@ -8032,6 +8016,7 @@
 +.fantom.foundation
 +.fantom.network
 +.fantv.hk
++.fanza.jp
 +.fap-xxx.com
 +.fap18.net
 +.fap666.com
@@ -8088,10 +8073,12 @@
 +.fastlane.ci
 +.fastlane.tools
 +.fastly-edge.com
++.fastly-insights.com
 +.fastly-terrarium.com
 +.fastly.com
 +.fastly.io
 +.fastly.net
++.fastlydns.net
 +.fastlylabs.com
 +.fastlylb.net
 +.faststone.org
@@ -8147,6 +8134,7 @@
 +.fc2ppv.tv
 +.fcacebook.com
 +.fcaebook.com
++.fce.gg
 +.fcebook.com
 +.fcebookk.com
 +.fcfacebook.com
@@ -8202,7 +8190,9 @@
 +.fetishshrine.com
 +.fetlife.com
 +.ffacebook.com
++.ffbbbdc6d3c353211fe2ba39c9f744cd.com
 +.ffddff.com
++.ffe390afd658c19dcbf707e0597b846d.de
 +.fffdm.com
 +.fffucked.com
 +.fflick.com
@@ -8354,6 +8344,7 @@
 +.firstns.cc
 +.firstpelvicexam.com
 +.firstprivatebank.com.mm
++.firstrade.com
 +.fishmpegs.com
 +.fitbit.com
 +.fitgirl-repacks.site
@@ -8432,6 +8423,7 @@
 +.fnlondon.com
 +.fnmt.es
 +.foampositeshoes.com
++.focusfeatures.com
 +.foftolia.com
 +.follasian.com
 +.followpype.com
@@ -8677,11 +8669,9 @@
 +.francemail.com
 +.frcasquesbeats.com
 +.free-3d-porn.com
-+.free-aa.com
 +.free-abbywinters.com
 +.free-avx.jp
 +.free-erobooks.com
-+.free-sns.com
 +.free-strip-games.com
 +.free-wap-tube.com
 +.free-xxx-porn.org
@@ -8774,7 +8764,6 @@
 +.friendfeed-media.com
 +.friendfeed.com
 +.friendfeedmedia.com
-+.frishoes.com
 +.fritchy.com
 +.frontiersin.org
 +.frontrow.com
@@ -9113,6 +9102,7 @@
 +.gemfire.net
 +.gemfury.com
 +.gemini.com
++.gemma.ai
 +.gen.lib.rus.ec
 +.genbank.ru
 +.gendai.net
@@ -9305,6 +9295,7 @@
 +.githubassets.com
 +.githubcopilot.com
 +.githubhackathon.com
++.githubhelp.com
 +.githubnext.com
 +.githubpreview.dev
 +.githubstatus.com
@@ -9369,7 +9360,6 @@
 +.gmail
 +.gmail.com
 +.gmgn.ai
-+.gmnetworks.net
 +.gmo
 +.gmo-aozora.com
 +.gmo-app.jp
@@ -9479,7 +9469,6 @@
 +.goodporn.to
 +.goodporno.cc
 +.goodreads.com
-+.goodsdunk.net
 +.goodsexporn.org
 +.goodsrv.de
 +.goog
@@ -9790,6 +9779,8 @@
 +.grabhentai.com
 +.grabpussy.com
 +.gradeuptube.com
++.grafana.com
++.grafana.net
 +.grafolio.com
 +.graias.com
 +.graiasmovies.com
@@ -9835,6 +9826,7 @@
 +.greginhollywood.com
 +.gridaware.app
 +.grok.com
++.grokbot.com
 +.grokipedia.com
 +.grooby.com
 +.groq.com
@@ -10021,6 +10013,7 @@
 +.hayabusa.media
 +.hayday.com
 +.haydaygame.com
++.hayu.com
 +.hayya.ae
 +.hbabit.com
 +.hbfile.net
@@ -10117,20 +10110,12 @@
 +.hdzog.com
 +.he.net
 +.headlinejobs.hk
-+.headphonepubs.com
-+.headphones-cool.com
 +.headphones-dre.com
 +.headphones-outlet-online.com
 +.headphonesbeatsaudio.com
 +.headphonesbeatsbydre.com
 +.headphoneses.com
-+.headphoneshome.com
-+.headphoneshotsales.com
-+.headphonesol.com
 +.headphonesretailer.com
-+.headphonessupply.com
-+.headphonezip.com
-+.headset987.com
 +.health026.click
 +.healthcarecareeronline.com
 +.healthreach.hk
@@ -10152,8 +10137,10 @@
 +.heise360182.buzz
 +.helixstudios.net
 +.helloavgirls.com
++.hellofax.com
 +.hellokittybeats.com
 +.hellomoto.com
++.hellosign.com
 +.hellosmartbook.com
 +.hellporno.com
 +.hellven.net
@@ -10379,10 +10366,8 @@
 +.hindawi.com
 +.hindiweb.com
 +.hinet.net
-+.hipaa6020.com
 +.hiporn.net
 +.hippyhillscomix.com
-+.hipzoom.net
 +.hiroshimabank.co.jp
 +.historyofdota.com
 +.historyofdota.net
@@ -10420,6 +10405,7 @@
 +.hkopentv.com
 +.hkporn.net
 +.hkreadingcity.net
++.hkt
 +.hkt-enterprise.com
 +.hkt-eye.com
 +.hkt.com
@@ -10487,7 +10473,6 @@
 +.hometrack.com.au
 +.hominis.media
 +.homo.xxx
-+.honawalaan.com
 +.honestpornreviews.com
 +.hongjie10.xyz
 +.hongjie11.xyz
@@ -10587,7 +10572,6 @@
 +.hotstunners.com
 +.hotteenfreecam.com
 +.hottestfilms.com
-+.hottestheadphonesonline.com
 +.hottystop.com
 +.hotwifemovies.com
 +.hotzxgirl.com
@@ -10739,7 +10723,6 @@
 +.hqtube.xxx
 +.hqxxxmovies.com
 +.hrecords.jp
-+.hrsaz.com
 +.hrtek.ru
 +.hsbc
 +.hsbc-alternatives.de
@@ -10983,7 +10966,6 @@
 +.icloud-isupport.com
 +.icloud-sandbox.com
 +.icloud.ch
-+.icloud.cn
 +.icloud.com
 +.icloud.com.cn
 +.icloud.de
@@ -11154,7 +11136,6 @@
 +.ignitesasia.com
 +.igniteseurope.com
 +.igoogle.com
-+.igoshopping.net
 +.igotpornpics.com
 +.igpublish.com
 +.igsonar.com
@@ -11265,7 +11246,7 @@
 +.ilife.gr
 +.ilife.wang
 +.illgames.jp
-+.illianacomputerrecycling.com
++.illumination.com
 +.illusion111.com
 +.illusionas.com
 +.illusionchn.com
@@ -11352,7 +11333,6 @@
 +.inaporn.com
 +.inasian.club
 +.inbox.ru
-+.incentivetravelgifts.com
 +.incestflix.com
 +.incesto.blog.br
 +.incestporn.xxx
@@ -11818,7 +11798,6 @@
 +.iphone5casescovers.com
 +.iphone5s5case.com
 +.iphoneacessorios.com.br
-+.iphonecase2013.com
 +.iphonecase5.com
 +.iphonecases100.com
 +.iphonecases5.com
@@ -11912,7 +11891,6 @@
 +.isheppc.com
 +.isiknowledge.com
 +.iskoot.com
-+.islamiccenterofnewlondon.com
 +.isnbank.ru
 +.isomorphiclabs.com
 +.iss138.com
@@ -11985,6 +11963,7 @@
 +.ius.io
 +.iutunes.com
 +.ivi.ru
++.ivi.tv
 +.ivicdn.tv
 +.ivintageporn.com
 +.iwank.tv
@@ -12578,7 +12557,6 @@
 +.kichikuou.com
 +.kick.com
 +.kickporn.com
-+.kickshatchannel.com
 +.kicksnike1.com
 +.kicu.tv
 +.kidgrid.tv
@@ -12710,7 +12688,6 @@
 +.konamiopen.jp
 +.konamisportsclub.jp
 +.konamistyle.jp
-+.kopfhorergunstigshop.com
 +.koreanpornmovie.com
 +.korewaeroi.com
 +.koronapay.com
@@ -12862,7 +12839,6 @@
 +.leavinghpinc.com
 +.lecoin.cc
 +.lede-project.org
-+.leecountytimes.com
 +.legaltracker.com
 +.legendofzelda.cn
 +.legendofzelda.com.cn
@@ -12901,7 +12877,6 @@
 +.lewdvrgames.com
 +.lewdweb.net
 +.lexisnexis.com
-+.lexuemei.com
 +.lezpoo.com
 +.lfai.foundation
 +.lg.com
@@ -12928,6 +12903,7 @@
 +.library.lol
 +.librarylovefest.com
 +.libraryofthumbs.com
++.librewolf.dev
 +.librewolf.net
 +.libsolutions.app
 +.libsolutions.domains
@@ -12963,6 +12939,9 @@
 +.lilhumpers.com
 +.liliav.com
 +.lilith-soft.com
++.limbuscompany.global
++.limbuscompanyapi.com
++.limbuscompanycdn.org
 +.limedia.tw
 +.limelight.com
 +.limer.tw
@@ -13202,7 +13181,6 @@
 +.lucahmelayu.club
 +.lucasentertainment.com
 +.lucasfilm.com
-+.luckyissue.com
 +.luckysrv.de
 +.lululu.one
 +.lunchwithpype.com
@@ -13237,7 +13215,6 @@
 +.lysol.com.cn
 +.lysol.com.mx
 +.lysol.net
-+.lyzsxx.com
 +.m-power.com
 +.m.me
 +.m12.vc
@@ -13366,7 +13343,6 @@
 +.makearmanotwar.com
 +.makebettercode.com
 +.makecode.org
-+.makeeu.com
 +.makeitopen.com
 +.makeitrealcontest.com
 +.makerepeater.jp
@@ -13380,7 +13356,6 @@
 +.malayporn.space
 +.malaypornhub.com
 +.mallandrinhas.net
-+.mallheadphone.com
 +.malotogo.ru
 +.malvastudios.com
 +.mamacitaz.com
@@ -13429,6 +13404,7 @@
 +.manuscdn.com
 +.manytoon.com
 +.manyvids.com
++.manyvoices.news
 +.maomi-shipin.com
 +.maomiav.one
 +.maomiav.top
@@ -13648,7 +13624,6 @@
 +.mayijiejie.com
 +.maying.co
 +.mbeats-tech.com
-+.mbheadphone.com
 +.mcafee.com
 +.mcb.com.mm
 +.mcbank.ru
@@ -13751,18 +13726,21 @@
 +.megacamz.com
 +.megaeth.com
 +.megafilmporno.com
++.megafon.cloud
 +.megafon.com
 +.megafon.ru
 +.megafonpro.ru
 +.megalodon.jp
 +.megamon.co.kr
 +.megapay.nz
++.megapbx.ru
 +.megaphone.fm
 +.megapornfreehd.com
 +.megaporno.com.br
 +.megapornpics.com
 +.megas4.com
 +.megasrv.de
++.megatech-it.ru
 +.megatitsminka.com
 +.megogo.net
 +.meguso.com
@@ -13800,6 +13778,7 @@
 +.met-nude.com
 +.meta.ai
 +.meta.com
++.metaaiusercontent.com
 +.metaaivm.com
 +.metabora.io
 +.metabrainz.org
@@ -13833,6 +13812,7 @@
 +.mgmt-azure-api.cn
 +.mgo-images.com
 +.mgo.com
++.mgts.ru
 +.mhcb.ru
 +.mhcbr.ru
 +.mhgui.com
@@ -13979,7 +13959,6 @@
 +.microsofttranslator-int.cn
 +.microsofttranslator.com
 +.microsoftuwp.com
-+.micstl.com
 +.midatlanticbmwmotorcycles.com
 +.midentsolutions.com
 +.midjourney.com
@@ -14391,6 +14370,7 @@
 +.mobile01.com
 +.mobilefacebook.com
 +.mobileicq.com
++.mobileid.ru
 +.mobileinternational.com
 +.mobileinternational.com.cn
 +.mobilemarketo.com
@@ -14533,7 +14513,6 @@
 +.monsterdrebeats-usa.com
 +.monsterdrebeats-usa.net
 +.monsterheadphone.net
-+.monsterproduct.net
 +.monstersbeatbydres.com
 +.monstersdebea.com
 +.monstersexporn.net
@@ -14548,7 +14527,6 @@
 +.moozporn.com
 +.morazzia.com
 +.more.tv
-+.moreheadphones.com
 +.morewithautodesk.com
 +.morganclaypool.com
 +.morisawa.co.jp
@@ -14700,6 +14678,7 @@
 +.msfteducation.ca
 +.msftncsi.com
 +.msftnet.org
++.msftstatic.com
 +.msgamesresearch.com
 +.msgamestudios.com
 +.mshome.net
@@ -14714,7 +14693,6 @@
 +.msn.cn
 +.msn.com
 +.msn.net
-+.msnbc.com
 +.msnewskids.com
 +.msnewskids.net
 +.msnewskids.org
@@ -14768,6 +14746,7 @@
 +.mulheresafoder.com
 +.mult34.com
 +.multicurrencycashpassport.com
++.multifon.ru
 +.multiplydiversity.com
 +.multporn.net
 +.muncloud.dog
@@ -15077,8 +15056,11 @@
 +.nbcolympics.com
 +.nbcsports.com
 +.nbcudigitaladops.com
++.nbcumv.com
 +.nbcuni.com
++.nbcunicareers.com
 +.nbcuniversal.com
++.nbcuniversalprivacy.com
 +.nbdh15.buzz
 +.nbys.tv
 +.nbys1.tv
@@ -15088,7 +15070,6 @@
 +.ncloud.com
 +.near.by
 +.nebay.net
-+.neborder.com
 +.nee4you.com
 +.needforspeed.com
 +.needforspeedboost.com
@@ -15195,7 +15176,6 @@
 +.new2fea.com
 +.new3dcomics.com
 +.newbeatsblackfriday.com
-+.newbemany.com
 +.newbienudes.com
 +.newbrazz.com
 +.newcastlenewslocal.com.au
@@ -15209,7 +15189,6 @@
 +.newhtbook.com
 +.newisiknowledge.com
 +.newlineporn.com
-+.newlysprung.net
 +.newmonst1erbeatsto1re.com
 +.newmonsterbeatsheadphones.com
 +.newpipe.net
@@ -15222,7 +15201,6 @@
 +.newsapi.com.au
 +.newscareers.co.uk
 +.newscdn.com.au
-+.newschristmasshopping.com
 +.newscommercial.co.uk
 +.newsconcierge.com.au
 +.newscorp.com
@@ -15288,7 +15266,6 @@
 +.nexus
 +.nexus-cdn.com
 +.nexusmods.com
-+.nflhotsalejerseys.com
 +.nflxext.com
 +.nflximg.com
 +.nflximg.net
@@ -15336,7 +15313,6 @@
 +.nicegram.cloud
 +.niceporn.tv
 +.nicesrv.de
-+.nicesshop.net
 +.nichepornsite.com
 +.nichepornsites.com
 +.nichost.ru
@@ -15654,6 +15630,7 @@
 +.notion.site
 +.notion.so
 +.notionusercontent.com
++.nousresearch.com
 +.novelai.net
 +.noveltrove.com
 +.novids.com
@@ -15923,6 +15900,7 @@
 +.o365weve.com
 +.o3t.ru
 +.o3team.ru
++.o7.com
 +.oaistatic.com
 +.oaistatsig.com
 +.oaiusercontent.com
@@ -15971,7 +15949,6 @@
 +.oed.com
 +.oekakiskey.com
 +.oemssl.cn
-+.offerairjordanlebron.com
 +.office
 +.office.com
 +.office.net
@@ -15992,7 +15969,6 @@
 +.offworldindustries.net
 +.ofiii.com
 +.ogakikyoritsu.co.jp
-+.ogameblog.com
 +.oghost.com.br
 +.oglobo.com.br
 +.ogp.me
@@ -16108,6 +16084,7 @@
 +.oninstagram.com
 +.onionshare.org
 +.onkakao.net
++.onlime.ru
 +.online-deals.net
 +.online-instagram.com
 +.onlineapplestore.com
@@ -16144,7 +16121,6 @@
 +.onmanorama.com
 +.onmschina.cn
 +.onsalekey.com
-+.onsaletrend.com
 +.onstream.cc
 +.onxxxtube.com
 +.onxxxvideo.com
@@ -16155,6 +16131,7 @@
 +.opac-project.eu
 +.openai.com
 +.openai.org
++.openaimerge.com
 +.openamt.com
 +.openapiplatform.com
 +.openapiservice.com
@@ -16437,7 +16414,6 @@
 +.patreon.com
 +.patreoncommunity.com
 +.patreonusercontent.com
-+.paulsimon-music.com
 +.pavpal.com
 +.pawchive.pw
 +.pawchive.st
@@ -16610,12 +16586,14 @@
 +.paywb.com
 +.paywb.ru
 +.payypal.com
++.payzonaecom.com
 +.pbabes.com
 +.pbiwebcontent.cn
 +.pbjar1205.pro
 +.pbs.org
 +.pc.com
 +.pca.st
++.pccw
 +.pccw.com
 +.pccwglobal.com
 +.pccwsolutions.com
@@ -16710,7 +16688,6 @@
 +.pepabo.com
 +.perfectgirls.net
 +.perfectgonzo.com
-+.perfectkickz.net
 +.perfectnaked.com
 +.perfectsexnow.com
 +.perfectshemales.com
@@ -16725,7 +16702,6 @@
 +.persiankitty.com
 +.person.com
 +.personaltrainermath.com
-+.personeelsland.com
 +.pervbank.ru
 +.pervclips.com
 +.perverse.sex
@@ -16772,9 +16748,7 @@
 +.picasaweb.org
 +.pichunter.com
 +.pickinguppussy.com
-+.picknicekicks.net
 +.pickpackapp.com
-+.pickshoesclothes.com
 +.picnik.com
 +.picpost.com
 +.pics.ee
@@ -16980,7 +16954,6 @@
 +.pobeda.page
 +.pobl-content.com
 +.pochtabank.ru
-+.pocketbiketrader.com
 +.pocketcasts.com
 +.poe.com
 +.poecdn.net
@@ -17526,6 +17499,7 @@
 +.projectcircuitbreaker.com
 +.projecteuclid.org
 +.projectjav.com
++.projectmoon.studio
 +.projectmurphy.net
 +.projectpoint.com
 +.projectpoint.net
@@ -17722,6 +17696,7 @@
 +.quatrowireless.com
 +.quatrum.com.br
 +.quay.io
++.questionablequesting.com
 +.questvisual.com
 +.quicinc.com
 +.quickbook.com.br
@@ -17881,7 +17856,6 @@
 +.rbplc.com
 +.rbrandlibrary.com
 +.rbsgate.com
-+.rbsgr.com
 +.rbspeakup.com
 +.rbsuat.com
 +.rbth.com
@@ -18029,7 +18003,6 @@
 +.redzonechannel.com
 +.ree007.xyz
 +.refah-bank.ir
-+.reform-apple.com
 +.reg.cloud
 +.reg.com
 +.reg.ru
@@ -18040,6 +18013,7 @@
 +.reiporno.com
 +.relateiq.com
 +.remirepo.net
++.remna.dev
 +.remna.st
 +.rencapbank.ru
 +.renchead.com
@@ -18055,12 +18029,11 @@
 +.rentaride.de
 +.renzhe.cloud
 +.repe21.com
++.replit.com
 +.repo.new
 +.report-megafon.ru
 +.repotama.com
 +.repsils.no
-+.repsneakermall.com
-+.repswing.com
 +.resao.com
 +.researchandcare.org
 +.researchgate.net
@@ -18214,6 +18187,7 @@
 +.roshy.tv
 +.rossiyasegodnya.com
 +.rostaxi.org
++.rostelecom-rb.ru
 +.rostelecom.ru
 +.rou.video
 +.roudao6.buzz
@@ -18419,7 +18393,6 @@
 +.sale-nikeshoes.com
 +.salebeatslasteststyle4you.com
 +.saleblackfridaydrebeats.com
-+.salecheaphandbags.com
 +.salesforce-setup.com
 +.salesforce-sites.com
 +.salesforce.com
@@ -18428,7 +18401,6 @@
 +.salesforceliveagent.com
 +.salesforcemarketingcloud.com
 +.sambaporno.com
-+.samebags.com
 +.samsung
 +.samsung.com
 +.samsung.com.cn
@@ -18489,7 +18461,6 @@
 +.sankeishop.jp
 +.sankie.net
 +.sanspo.com
-+.sanvaras.com
 +.saobjpg.com
 +.saoni91.xyz
 +.saonia.xyz
@@ -18592,7 +18563,6 @@
 +.scitation.org
 +.scival.com
 +.scmp.com
-+.scnshop.cc
 +.scnsrc.me
 +.scolle.net
 +.scoop.sh
@@ -18629,6 +18599,7 @@
 +.seaofsolitude.com
 +.seaporn.org
 +.search.xxx
++.searchgpt.com
 +.searchlightpictures.com
 +.seasidestory.tokyo
 +.seattlespheres.com
@@ -19011,8 +18982,6 @@
 +.shittytube.com
 +.shizuokabank.co.jp
 +.shockingmovies.com
-+.shoers.com
-+.shoestop2.com
 +.shokochukin.co.jp
 +.shonai.co.jp
 +.shooshtime.com
@@ -19063,8 +19032,6 @@
 +.shopminiusa.com
 +.shopmonsterbeats.com
 +.shoppercentre.com
-+.shopping-days.net
-+.shoppinguheadphones.com
 +.shops-disney.com
 +.shopspeedtv.com
 +.shoptraivip.com
@@ -19182,7 +19149,6 @@
 +.siteripz.net
 +.situero.com
 +.six9dy.pw
-+.sixte.st
 +.sjcollect.com
 +.sjhsp1.buzz
 +.skate2.com
@@ -19199,6 +19165,7 @@
 +.skills.sh
 +.skillshare.com
 +.skinstrip.net
++.skinswap.com
 +.skokka.com
 +.sksarab.top
 +.skunkgirl.cc
@@ -19317,13 +19284,11 @@
 +.snapwebcams.com
 +.snbank.ru
 +.sndcdn.com
-+.sneaker666.com
-+.sneakerpage.net
-+.sneakerskick.com
 +.sngb.ru
 +.snjulebu.com
 +.snk-corp.co.jp
 +.snk-corp.info
++.snkesports.com
 +.snkplaymore.info
 +.snmc.io
 +.snow.me
@@ -19495,7 +19460,6 @@
 +.sora6.com
 +.sorcerersarena.com
 +.sos44.com
-+.soso7778.com
 +.souka.xyz
 +.soundcloud.cloud
 +.soundcloud.com
@@ -19522,6 +19486,7 @@
 +.soyjak.party
 +.soyjak.st
 +.sp.cool
++.spacebattles.com
 +.spaceexplored.com
 +.spacely.com.au
 +.spacemail.com
@@ -19545,8 +19510,8 @@
 +.spasibosberbank.ru
 +.spbexchange.ru
 +.spcc-sp.com
++.spd-mgts.ru
 +.spearhead.kr
-+.specialtyheadphones.com
 +.spectraltube.com
 +.speeddreamride.com
 +.speedfantasybid.com
@@ -19565,7 +19530,6 @@
 +.spicywriter.com
 +.spiedigitallibrary.org
 +.spigotmc.org
-+.spiritclubs.com
 +.spiritofecstasy.com
 +.spizoo.com
 +.splatoon2tournament.com
@@ -19809,6 +19773,7 @@
 +.steaminventoryhelper.com
 +.steamofporn.com
 +.steamos.cloud
++.steampeek.hu
 +.steampowered.com
 +.steampowered.com.8686c.com
 +.steampp.net
@@ -19934,7 +19899,6 @@
 +.sucksex.com
 +.sukafeti.jp
 +.sukebelinks.com
-+.sulwerphoto.com
 +.summerstage.ru
 +.summitceo.ru
 +.sumomo-ch.com
@@ -19942,7 +19906,6 @@
 +.sunbingo.co.uk
 +.sundanceignite2016.com
 +.sundayready.com
-+.sunglassessale2014.com
 +.sunporno.com
 +.supadou.blogism.jp
 +.supanimegames.com
@@ -19954,7 +19917,6 @@
 +.supercellid.com
 +.supercellstore.com
 +.supercoach.com.au
-+.superearsenjoy.com
 +.supergratisporno.com
 +.superhqporn.com
 +.superjapanesesex.com
@@ -19971,7 +19933,6 @@
 +.superstation.com.tw
 +.superuser.com
 +.supjav.com
-+.supplybestjerseys.com
 +.support-uber.com
 +.supportfacebook.com
 +.supr.cl
@@ -20089,7 +20050,6 @@
 +.szabadeuropa.hu
 +.szcheapmonsterheadphones.com
 +.szexvideo.top
-+.szwinnertechnology.com
 +.t-access.ru
 +.t-bank-app.ru
 +.t-bank-app.su
@@ -20142,7 +20102,6 @@
 +.taiwansex.tw
 +.tajimabank.co.jp
 +.take2games.com
-+.takegoto.com
 +.takens.tw
 +.taknai.com
 +.takporn.com
@@ -20278,6 +20237,7 @@
 +.telegram.space
 +.telekom.com
 +.telekom.de
++.telemundo.com
 +.telerik.com
 +.telesco.pe
 +.telesec.de
@@ -20323,30 +20283,6 @@
 +.teslamotors.com
 +.teslamotors.com.cn
 +.teslazta.net
-+.test-ipv6.alpinedc.ch
-+.test-ipv6.arauc.br
-+.test-ipv6.belwue.net
-+.test-ipv6.carnet.hr
-+.test-ipv6.cl
-+.test-ipv6.com
-+.test-ipv6.cs.umd.edu
-+.test-ipv6.csclub.uwaterloo.ca
-+.test-ipv6.cz
-+.test-ipv6.epic.network
-+.test-ipv6.fratec.net
-+.test-ipv6.freerangecloud.com
-+.test-ipv6.go6.si
-+.test-ipv6.hu
-+.test-ipv6.is
-+.test-ipv6.iu13.net
-+.test-ipv6.ke.liquidtelecom.net
-+.test-ipv6.noroutetohost.net
-+.test-ipv6.roedu.net
-+.test-ipv6.se
-+.test-ipv6.sin.vr.org
-+.test-ipv6.ttk.ru
-+.testipv6.cn
-+.testipv6.de
 +.testonfox.com
 +.tetrika-school.ru
 +.tettediferro.it
@@ -20506,7 +20442,6 @@
 +.thetvdb.com
 +.thetype.cloud
 +.thetype.com
-+.theuab.net
 +.theverge.com
 +.thevirtualsexreview.com
 +.thewaltdisneycompany.com
@@ -20520,6 +20455,7 @@
 +.thinkboxsoftware.com
 +.thinkdifferent.us
 +.thinkofliving.com
++.thinkorswim.com
 +.thinkquarterly.co.uk
 +.thinkquarterly.com
 +.thinkwithgoogle.com
@@ -20603,9 +20539,12 @@
 +.tiktokglobalshopv.com
 +.tiktokminis.us
 +.tiktokrow-cdn.com
++.tiktokshop.com
++.tiktokstaticb.com
 +.tiktokv.com
 +.tiktokv.eu
 +.tiktokv.us
++.tiktokvapp.com
 +.tiktokw.eu
 +.tiktokw.us
 +.tilda.cc
@@ -20754,6 +20693,7 @@
 +.torproject.org
 +.torrentkitty.tv
 +.torrindex.net
++.tortoisegit.org
 +.tospo-keiba.jp
 +.tospotify.com
 +.totalmateria.com
@@ -20785,7 +20725,6 @@
 +.tracker.gg
 +.tracker.network
 +.tracking-location.com
-+.tradevip1.com
 +.tradingview.com
 +.trae.ai
 +.trafficmanager.cn
@@ -20918,7 +20857,6 @@
 +.tsuradou.noonvob.com
 +.tsyum.com
 +.ttcdn-us.com
-+.tteshop.com
 +.ttlivecdn.com
 +.ttoverseaus.net
 +.ttvnw.net
@@ -21147,6 +21085,7 @@
 +.udndata.com
 +.udnfunlife.com
 +.udtrucksmeena.com
++.udxfpp.com
 +.ueberamazon.de
 +.uflash.tv
 +.uguide.ru
@@ -21206,11 +21145,18 @@
 +.united.ru
 +.unity.com
 +.unity3d.com
++.universalbeijingresort.com
++.universalhorrorunleashed.com
++.universalkidsresort.com
 +.universalorlando.com
++.universalpictures.co.uk
 +.universalpictures.com
++.universalpicturesathome.com
 +.universalpicturesinternational.com
++.universalproductsexperiences.com
 +.universalscalablefirmware.org
 +.universalstudioshollywood.com
++.universalukproject.co.uk
 +.universitypressscholarship.com
 +.unkoscene.com
 +.unlocklimitlesslearning.com
@@ -21221,7 +21167,6 @@
 +.unrealengine.com
 +.unrealtournament.com
 +.unsplash.com
-+.unstyle.us
 +.unusualporn.net
 +.unwire.hk
 +.uo.com
@@ -21230,6 +21175,7 @@
 +.updatetube.com
 +.upfrontcfd.com
 +.upfrontfea.com
++.uphe.com
 +.upholdjustice.org
 +.upjav.cc
 +.uplay-istrip.com
@@ -21267,6 +21213,7 @@
 +.userpxt.io
 +.usersdrive.com
 +.usertrust.com
++.usj.co.jp
 +.usocial.pro
 +.usvimosquito.com
 +.usvimosquitoproject.com
@@ -21304,9 +21251,9 @@
 +.uxthemes.com
 +.uxzw.club
 +.v-av.com
-+.v-has.com
 +.v.gd
 +.v.ps
++.v2ex.co
 +.v2ex.com
 +.v2fly.org
 +.v2ph.com
@@ -21590,6 +21537,7 @@
 +.viber.co
 +.viber.com
 +.viber.me
++.vibes.ai
 +.video-jav.net
 +.video-one.com
 +.video.fc2.com
@@ -21661,11 +21609,9 @@
 +.vip-beats.com
 +.vipbeatsbydre.com
 +.vipergirls.to
-+.vipheadphones.com
 +.vipissy.com
 +.vipmatureporn.com
 +.vipoo.es
-+.vipshoes2.com
 +.vipstudiocali.com
 +.viqeo.tv
 +.viqeotv.com
@@ -21844,6 +21790,7 @@
 +.viu.tv
 +.vivaldi.com
 +.vivaxnxx.com
++.vivox.com
 +.vixen.com
 +.vixengroup.com
 +.vixvids.to
@@ -21979,6 +21926,7 @@
 +.vodafone.de
 +.vodafone.it
 +.vodafone.nl
++.vodafoneziggo.nl
 +.vokevr.com
 +.vol.moe
 +.volvo
@@ -22283,7 +22231,6 @@
 +.warp.plus
 +.warroom.org
 +.warthunder.com
-+.wasdj.com
 +.washa.tv
 +.washingtondcbmw.com
 +.washingtonpost.com
@@ -22386,7 +22333,9 @@
 +.webex.de
 +.webex.es
 +.webex.fr
++.webflow-ext.com
 +.webflow.com
++.webflow.io
 +.webgata.net
 +.webgirlsonline.net
 +.webhosting.com
@@ -22407,6 +22356,7 @@
 +.webpass.net
 +.webpkgcache.com
 +.webrtc.org
++.website-files.com
 +.webtoons.com
 +.webtoonscorp.com
 +.webtype.com
@@ -22486,10 +22436,6 @@
 +.wholefoodsmarket.com
 +.wholekidsfoundation.org
 +.wholeplanetfoundation.org
-+.wholesale-exporter1.com
-+.wholesalediscountpurses.com
-+.wholesalefine.com
-+.wholesaleonlinemart.com
 +.wholevideos.com
 +.whonix.org
 +.whoreasianporn.com
@@ -22708,7 +22654,6 @@
 +.workspaceone.com
 +.workstations.tv
 +.world3d.biz
-+.worldcoinpay.com
 +.worldcuprussia.com
 +.worldcurrencycard.co.za
 +.worldemojiawards.com
@@ -22755,6 +22700,7 @@
 +.wsjplus.com
 +.wsjshop.com
 +.wsjwine.com
++.wsot2022.com
 +.wtfpeople.com
 +.wtmobile.com
 +.wto.org
@@ -23025,18 +22971,19 @@
 +.xn--d1abkf4ap.fun
 +.xn--d1acpjx3f.xn--p1ai
 +.xn--d4ty0ojsqzfd.com
++.xn--e1aapchhekkk.xn--p1ai
 +.xn--e1adjldbbpv.xn--90ais
 +.xn--e1aigb.xn--p1ai
-+.xn--fiqs8s1bxp3anr7a.hk
-+.xn--fiqs8s1bxp3anr7a.xn--j6w193g
-+.xn--fiqs8s1byzqyvl.hk
-+.xn--fiqs8s1byzqyvl.xn--j6w193g
++.xn--fiq80y.hk
++.xn--fiq80y.xn--j6w193g
++.xn--fiq80y3xbiwr.hk
++.xn--fiq80y3xbiwr.xn--j6w193g
++.xn--fiq80y3xbiwrs0kiu9d.hk
++.xn--fiq80y3xbiwrs0kiu9d.xn--j6w193g
 +.xn--fiqs8sxootzz.cn
 +.xn--fiqs8sxootzz.xn--hxt814e
 +.xn--flw351e
 +.xn--flw351e.com
-+.xn--gdt08a.hk
-+.xn--gdt08a.xn--j6w193g
 +.xn--ggle-55da.com
 +.xn--gmq348bujlxrb.com
 +.xn--gmq92kd2rm1kx34a.com
@@ -23055,22 +23002,16 @@
 +.xn--mts47c3w9b1qr.cn
 +.xn--mts47c3w9b1qr.net
 +.xn--mtswd61ejxq.com
-+.xn--mxtq18a.hk
-+.xn--mxtq18a.xn--j6w193g
 +.xn--ngstr-lra8j.com
 +.xn--ohq11k7pl25iyo8a.cn
 +.xn--p8j9a0d9c9a.xn--q9jyb4c
 +.xn--pearsonenespaol-brb.com
 +.xn--pssu7ci2j23mp9ny48b.hk
 +.xn--pssu7ci2j23mp9ny48b.xn--j6w193g
-+.xn--pssu7cv61af1tcs59bnvd.hk
-+.xn--pssu7cv61af1tcs59bnvd.xn--j6w193g
++.xn--pssu7ci3q5oge0ai91q.xn--j6w193g
 +.xn--pssu7cv61af44b.hk
 +.xn--pssu7cv61af44b.xn--j6w193g
-+.xn--pssu7cv61ahw8aq79bztd.hk
-+.xn--pssu7cv61ahw8aq79bztd.xn--j6w193g
-+.xn--pssu7cv61ahwcb1p2yk.hk
-+.xn--pssu7cv61ahwcb1p2yk.xn--j6w193g
++.xn--pssu7cz8nr8ibkx1e8a.xn--j6w193g
 +.xn--q41am8x.com
 +.xn--qcka1pmc
 +.xn--qoq462m.com
@@ -23084,11 +23025,7 @@
 +.xn--uis17aj9kmuf.com
 +.xn--uis44a.xn--j6w193g
 +.xn--urs05q.jp
-+.xn--wcv22d.hk
-+.xn--wcv22d.xn--j6w193g
 +.xn--wcvs22d.xn--j6w193g
-+.xn--wcvs22d1m.hk
-+.xn--wcvs22d1m.xn--j6w193g
 +.xn--x-qeu1ji09tzlg.biz
 +.xn--x-qeu1ji09tzlg.net
 +.xn--xsq421m.com
@@ -23607,7 +23544,6 @@
 +.yandexlyceum.ru
 +.yandexmetrica.com
 +.yandexwebcache.net
-+.yandexwebcache.org
 +.yango-ads.com
 +.yango-b2b.com
 +.yango-team.com
@@ -23640,8 +23576,10 @@
 +.yaya.cyou
 +.yayadizhi.xyz
 +.yazhouse8.com
++.yb-payment.ru
 +.yccdn.ru
 +.yclients.com
++.yclients.ru
 +.ycombinator.com
 +.ydb.tech
 +.ydn.com.tw
@@ -24064,6 +24002,7 @@
 +.zhuichaguoji.org
 +.zhuzhushipin-app.com
 +.zibacity.com
++.ziggo.nl
 +.ziglang.org
 +.zigzag.kr
 +.zind.cloud
@@ -24163,6 +24102,7 @@ agb9r0ad.qllfkl.com
 angle.com.tw
 api-p.videomarket.jp
 apps5.oingo.com
+aurora-customization-usw2.lithium.com
 avail.googleflights.net
 bbs.boingboing.net
 beck-online.beck.de
@@ -24176,6 +24116,7 @@ cdn-spotify-experiments.conductrics.com
 cdn.js7k.com
 cisco.evergage.com
 clickserve.cc-dt.com
+courses.myecnu.org
 crl.versign.net
 dartsearch-cn.net
 databank.worldbank.org
@@ -24200,6 +24141,7 @@ gtm.oasisfeng.com
 hb4bbbbb.pmhcjk.com
 holoxx.f5.si
 hpstore.corpmerchandise.com
+http-intake.logs.us5.datadoghq.com
 hub.slarker.me
 i.jeded.com
 imperial.insendi.com

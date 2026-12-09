@@ -58,8 +58,10 @@
 +.xamarin.com
 az764295.vo.msecnd.net
 bingsettingssearch.trafficmanager.net
+builds.dotnet.microsoft.com
 default.exp-tas.com
 developer.microsoft.com
+dotnetcli.trafficmanager.net
 download.visualstudio.microsoft.com
 dtlgalleryint.cloudapp.net
 packages.microsoft.com
@@ -67,8 +69,10 @@ poshtestgallery.cloudapp.net
 psg-int-centralus.cloudapp.net
 psg-int-eastus.cloudapp.net
 rink.hockeyapp.net
+sundry-star-net-geo.trafficmanager.net
 vscode-sync-insiders.trafficmanager.net
 vscode-sync.trafficmanager.net
 vscode.blob.core.windows.net
+vscode.download.prss.microsoft.com
 vscode.search.windows.net
 vsmarketplacebadge.apphb.com

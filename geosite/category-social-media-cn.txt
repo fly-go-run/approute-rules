@@ -24,6 +24,7 @@
 +.jiayuan.com
 +.jike.city
 +.jikecdn.com
++.jyimg.com
 +.krcom.cn
 +.laiyagushi.com
 +.maimai.cn
@@ -40,6 +41,7 @@
 +.rnote.com
 +.ruguoapp.com
 +.shihuo.cn
++.shihuocdn.cn
 +.sina
 +.sina.cn
 +.sina.com
@@ -62,6 +64,7 @@
 +.uneed.com
 +.uneedx.com
 +.videoself.cn
++.vipbaihe.com
 +.vzuu.com
 +.wbimg.cn
 +.wbimg.com

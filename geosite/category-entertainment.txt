@@ -73,6 +73,7 @@
 +.amcn.com
 +.amcnetworks.com
 +.amcplus.com
++.amdgaming.com
 +.ameba.jp
 +.amebame.com
 +.amebaownd.com
@@ -254,6 +255,7 @@
 +.cxacg.com
 +.cyberpunk.net
 +.cygames.co.jp
++.cygames.com
 +.cygames.jp
 +.d4dj-pj.com
 +.da-files.com
@@ -488,6 +490,7 @@
 +.fanfictionero.com
 +.fast.com
 +.fc-buddyfight.com
++.fce.gg
 +.fic.fan
 +.ficador.com
 +.ficbook.net
@@ -759,6 +762,7 @@
 +.itunesu.net
 +.iutunes.com
 +.ivi.ru
++.ivi.tv
 +.ivicdn.tv
 +.iyf.tv
 +.joinmaidez.com
@@ -831,6 +835,9 @@
 +.likeeapp.ru
 +.likeevideo.com
 +.likeevideo.ru
++.limbuscompany.global
++.limbuscompanyapi.com
++.limbuscompanycdn.org
 +.linetv.tw
 +.litbus-anime.com
 +.litv.tv
@@ -970,6 +977,7 @@
 +.neoforged.net
 +.netflix.ca
 +.netflix.com
++.netflix.com.edgesuite.net
 +.netflix.net
 +.netflixdnstest0.com
 +.netflixdnstest1.com
@@ -1184,6 +1192,7 @@
 +.prod.service.minerva.devices.a2z.com
 +.product.co.jp
 +.projectapex.com
++.projectmoon.studio
 +.promodj.com
 +.protondb.com
 +.pscdn.co
@@ -1319,6 +1328,7 @@
 +.simg.jp
 +.skate2.com
 +.sketchfab.com
++.skinswap.com
 +.skylanders.com
 +.sledgehammergames.com
 +.sling.com
@@ -1328,6 +1338,7 @@
 +.sndcdn.com
 +.snk-corp.co.jp
 +.snk-corp.info
++.snkesports.com
 +.snkplaymore.info
 +.snmc.io
 +.snowmiku.com
@@ -1355,6 +1366,7 @@
 +.spoti.fi
 +.spotify-everywhere.com
 +.spotify.com
++.spotify.com.edgesuite.net
 +.spotify.design
 +.spotify.link
 +.spotifycdn.com
@@ -1410,6 +1422,7 @@
 +.steamgames.com
 +.steaminventoryhelper.com
 +.steamos.cloud
++.steampeek.hu
 +.steampowered.com
 +.steampowered.com.8686c.com
 +.steamserver.net
@@ -1488,11 +1501,14 @@
 +.tiktokglobalshopv.com
 +.tiktokminis.us
 +.tiktokrow-cdn.com
++.tiktokshop.com
++.tiktokstaticb.com
 +.tiktokv.com
 +.tiktokv.com.edgekey.net
 +.tiktokv.com.edgesuite.net
 +.tiktokv.eu
 +.tiktokv.us
++.tiktokvapp.com
 +.tiktokw.eu
 +.tiktokw.us
 +.titanfall.com
@@ -1983,7 +1999,6 @@ media-rockstargames-com.akamaized.net
 mobilelive-hamivideo.cdn.hinet.net
 msh.amazon.co.uk
 nbbb1bb7.pmhcjk.com
-netflix.com.edgesuite.net
 notify.ppy.sh
 ntdfreemobile-tgc.cdn.hinet.net
 ntdfreepc-tgc.cdn.hinet.net
@@ -2015,7 +2030,6 @@ scc-hamivideo.cdn.hinet.net
 scc.ott.hinet.net
 sentry.ppy.sh
 spectator.ppy.sh
-spotify.com.edgesuite.net
 spotify.map.fastly.net
 spotify.map.fastlylb.net
 static-hamivideo.cdn.hinet.net

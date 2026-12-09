@@ -1,7 +1,9 @@
 +.agentclientprotocol.com
++.ai.meta.com
 +.ai.studio
 +.aicode.googleapis.com
 +.aida.googleapis.com
++.aidemos.meta.com
 +.aisandbox-pa.googleapis.com
 +.aistudio.google.com
 +.ant.dev
@@ -12,6 +14,7 @@
 +.antspace.dev
 +.anythingllm.com
 +.arena.ai
++.artificialanalysis.ai
 +.bard.google.com
 +.cerebras.ai
 +.chat.com
@@ -37,6 +40,7 @@
 +.claudestudio.com
 +.claudeusercontent.com
 +.clawhub.ai
++.cline.bot
 +.clipdrop.co
 +.codeium.com
 +.codeiumdata.com
@@ -47,6 +51,8 @@
 +.comfy.org
 +.comfyci.org
 +.comfyregistry.org
++.commandcode.ai
++.context7.com
 +.copilot-stg.com
 +.copilot.cloud.microsoft
 +.copilot.com
@@ -72,6 +78,7 @@
 +.duck.ai
 +.elevenlabs.com
 +.elevenlabs.io
++.elevenlabsusercontent.com
 +.envato-static.com
 +.envato.com
 +.envatousercontent.com
@@ -82,6 +89,7 @@
 +.gemini.google
 +.gemini.google.com
 +.gemini.gstatic.com
++.gemma.ai
 +.generativeai.google
 +.generativelanguage.googleapis.com
 +.githubcopilot.com
@@ -89,6 +97,7 @@
 +.grazie.aws.intellij.net
 +.grok.com
 +.grok.x.com
++.grokbot.com
 +.grokipedia.com
 +.groq.com
 +.h2o.ai
@@ -107,6 +116,7 @@
 +.labstailwind.pa.googleapis.com
 +.langchain.com
 +.liveperson.net
++.llama.com
 +.lmstudio.ai
 +.lovart.ai
 +.lpsnmedia.net
@@ -116,6 +126,7 @@
 +.manuscdn.com
 +.marscode.com
 +.meta.ai
++.metaaiusercontent.com
 +.metaaivm.com
 +.midjourney.com
 +.minimax.io
@@ -128,6 +139,7 @@
 +.notebooklm.google
 +.notebooklm.google.com
 +.notegpt.io
++.nousresearch.com
 +.novelai.net
 +.oaistatic.com
 +.oaistatsig.com
@@ -138,6 +150,7 @@
 +.openai.com
 +.openai.com.cdn.cloudflare.net
 +.openai.org
++.openaimerge.com
 +.openart.ai
 +.openclaw.ai
 +.opencode.ai
@@ -153,6 +166,7 @@
 +.proactivebackend-pa.googleapis.com
 +.qoder.com
 +.robinfrontend-pa.googleapis.com
++.searchgpt.com
 +.sider.ai
 +.sora.com
 +.spicywriter.com
@@ -165,6 +179,7 @@
 +.tripo3d.ai
 +.turn.livekit.cloud
 +.typesafe.ai
++.vibes.ai
 +.windsurf.build
 +.windsurf.com
 +.x.ai
@@ -176,6 +191,9 @@ alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients6.google.com
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
+appsgenaiserver-pa.clients.google.com
+appsgenaiserver-pa.clients6.google.com
+appsgenaiserver-pa.googleapis.com
 browser-intake-datadoghq.com
 cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
@@ -187,8 +205,12 @@ copilotprodattachments.blob.core.windows.net
 daily-cloudcode-pa.googleapis.com
 geminiweb-pa.clients.google.com
 geminiweb-pa.clients6.google.com
+http-intake.logs.us5.datadoghq.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
+o1158394.ingest.us.sentry.io
+o207216.ingest.sentry.io
+o207216.ingest.us.sentry.io
 o33249.ingest.sentry.io
 o33249.ingest.us.sentry.io
 openai.qualtrics.com
@@ -199,6 +221,7 @@ openaicom.imgix.net
 openaicomproductionae4b.blob.core.windows.net
 ppl-ai-file-upload.s3.amazonaws.com
 pplx-res.cloudinary.com
+production-copilot-host-westus.webpubsub.azure.com
 production-openaicom-storage.azureedge.net
 servd-anthropic-website.b-cdn.net
 webchannel-alkalimakersuite-pa.clients6.google.com

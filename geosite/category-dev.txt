@@ -37,6 +37,8 @@
 +.bitvise.com
 +.blazor.net
 +.blogoverflow.com
++.bmonkeys.net
++.boldgrid.com
 +.bootstrapcdn.com
 +.botframework.com
 +.botorch.org
@@ -48,6 +50,7 @@
 +.bugsnag.com
 +.builtwithnix.org
 +.busybox.net
++.cachix.org
 +.calendarserver.org
 +.canonical.com
 +.carekit.org
@@ -55,6 +58,7 @@
 +.chocolatey.org
 +.clearlinux.org
 +.clojure.org
++.cloudwp.dev
 +.cnpmjs.org
 +.codeberg.org
 +.codeberg.page
@@ -78,6 +82,7 @@
 +.dartlang.org
 +.dartpad.dev
 +.datalore.io
++.debian.map.fastlydns.net
 +.debian.org
 +.deno.com
 +.deno.land
@@ -99,6 +104,7 @@
 +.dotdeb.org
 +.draftjs.org
 +.ecr.aws
++.editorx.com
 +.electronjs.org
 +.elegantthemes.com
 +.elementary.io
@@ -212,6 +218,8 @@
 +.golang.com
 +.golang.net
 +.golang.org
++.grafana.com
++.grafana.net
 +.graphengine.io
 +.grazie.ai
 +.greenend.org.uk
@@ -374,6 +382,7 @@
 +.packagist.org
 +.packer.io
 +.paint.net
++.parastorage.com
 +.parse.com
 +.pcre.org
 +.perl.org
@@ -422,6 +431,7 @@
 +.regex101.com
 +.remirepo.net
 +.renderingtoolkit.org
++.replit.com
 +.repo.new
 +.researchandcare.org
 +.researchkit.cn
@@ -508,6 +518,7 @@
 +.timestamp.apple.com
 +.tmimgcdn.com
 +.topcoder.com
++.tortoisegit.org
 +.ubuntu-touch.io
 +.ubuntu.com
 +.ubuntu.net
@@ -534,6 +545,7 @@
 +.visualstudio.com
 +.visualstudio.eu
 +.visualstudio.net
++.vivox.com
 +.vsassets.io
 +.vscode-cdn.net
 +.vscode-unpkg.net
@@ -544,12 +556,22 @@
 +.w.org
 +.wapm.io
 +.wasmer.io
++.webflow-ext.com
 +.webflow.com
++.webflow.io
 +.webkit.org
 +.webkitgtk.org
 +.weblate.org
 +.webobjects.com
++.website-files.com
 +.wireshark.org
++.wix-code.com
++.wix.com
++.wixanswers.com
++.wixapps.net
++.wixmp.com
++.wixsite.com
++.wixstatic.com
 +.wordcamp.org
 +.wordpress.com
 +.wordpress.net
@@ -575,6 +597,7 @@ appleworldwidedeveloper.hb-api.omtrdc.net
 appleworldwidedeveloper.sc.omtrdc.net
 az764295.vo.msecnd.net
 bingsettingssearch.trafficmanager.net
+builds.dotnet.microsoft.com
 copilotprodattachments.blob.core.windows.net
 crashlyticsreports-pa.googleapis.com
 d29vzk4ow07wi7.cloudfront.net
@@ -583,6 +606,7 @@ developer.microsoft.com
 developers.facebook.com
 docker-images-prod.6aa30f8b08e16409b46e0173d6de2f56.r2.cloudflarestorage.com
 docker-pinata-support.s3.amazonaws.com
+dotnetcli.trafficmanager.net
 download.visualstudio.microsoft.com
 dtlgalleryint.cloudapp.net
 firebase.googleapis.com
@@ -611,6 +635,7 @@ notary-submissions-prod.s3.us-west-2.amazonaws.com
 p-events-delivery.akamaized.net
 packages.microsoft.com
 poshtestgallery.cloudapp.net
+production-copilot-host-westus.webpubsub.azure.com
 productionresultssa0.blob.core.windows.net
 productionresultssa1.blob.core.windows.net
 productionresultssa10.blob.core.windows.net
@@ -634,8 +659,10 @@ productionresultssa9.blob.core.windows.net
 psg-int-centralus.cloudapp.net
 psg-int-eastus.cloudapp.net
 rink.hockeyapp.net
+sundry-star-net-geo.trafficmanager.net
 vscode-sync-insiders.trafficmanager.net
 vscode-sync.trafficmanager.net
 vscode.blob.core.windows.net
+vscode.download.prss.microsoft.com
 vscode.search.windows.net
 vsmarketplacebadge.apphb.com

@@ -67,6 +67,7 @@
 +.lantern.io
 +.log.rw
 +.lokinet.org
++.manyvoices.news
 +.metacubex.one
 +.nftstorage.link
 +.nsloon.com
@@ -84,6 +85,7 @@
 +.psiphon.ca
 +.psiphon3.com
 +.pwnedpasswords.com
++.remna.dev
 +.remna.st
 +.sagernet.org
 +.shadowlaunch.com

@@ -1,3 +1,4 @@
++.ai-indeed.com
 +.aispeech.com
 +.antafu.com
 +.antaq.com
@@ -10,6 +11,9 @@
 +.butterfly-static.cn
 +.butterflyai.cn
 +.chatglm.cn
++.chatterfly.cn
++.chatterfly.tencent.com
++.chatterflycdn.com
 +.clawhub-mirror.com
 +.codebuddy.cn
 +.coze-dns-01.com
@@ -34,11 +38,15 @@
 +.diandianlife.top
 +.doubao-dev.com
 +.doubao.com
++.doubaoapps.com
 +.doubaocdn.com
 +.doudou.com
 +.dui.ai
 +.duiopen.com
 +.dumate.cn
++.favonis.cloud
++.favonis.com
++.favonis.space
 +.faxingbao.com
 +.hailuoai.com
 +.happyhorse.cn
@@ -46,6 +54,7 @@
 +.hi-butterfly.cn
 +.hunyuan.tencent.com
 +.instreet.com
++.kakaxing.com
 +.kechuangai.com
 +.kimi.com
 +.kling-ai.com
@@ -72,6 +81,7 @@
 +.myparallelstory.com
 +.n.cn
 +.namiso.com
++.nia-teams.com
 +.obriccloud.com
 +.obricclouddw.com
 +.oceancloudapi.com
@@ -85,6 +95,12 @@
 +.rwkv.cn
 +.rwkv.com
 +.safeskill.cn
++.senseaudio.cn
++.senseavatar.com
++.sensecore.cn
++.sensefoundry.cn
++.sensenova.cn
++.sensetime.com
 +.shunjing.xin
 +.skillhub.cn
 +.sleeplesshorizon.cn
@@ -97,7 +113,9 @@
 +.trae.com.cn
 +.trae.guru
 +.workbuddy.cn
++.workbuddy.host
 +.xiaoaiassist.com
++.xiaohuanxiong.com
 +.xiaomimimo.com
 +.xiezuocat.com
 +.xinghuo.xfyun.cn

@@ -8,6 +8,7 @@
 +.chinamobileltd.com
 +.cmcc-cs.cn
 +.cmdcxls.com
++.cmecloud.cn
 +.cmft.com.cn
 +.cmicapm.com
 +.cmicrwx.cn
@@ -18,6 +19,7 @@
 +.cmvideo.cn
 +.cxzx10086.cn
 +.cytxl.com.cn
++.ecpan.cn
 +.fetion-portal.com
 +.fetionpic.com
 +.fxltsbl.com
@@ -29,5 +31,9 @@
 +.miguvideo.com
 +.mmarket.com
 +.mmarket6.com
++.mnc000.mcc460.pub.3gppnetwork.org
++.mnc002.mcc460.pub.3gppnetwork.org
++.mnc004.mcc460.pub.3gppnetwork.org
++.mnc007.mcc460.pub.3gppnetwork.org
 +.online-cmcc.cn
 +.zdsdp.com

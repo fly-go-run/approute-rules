@@ -4,6 +4,7 @@
 +.cdnvideo.ru
 +.cdnvideohub.com
 +.ivi.ru
++.ivi.tv
 +.ivicdn.tv
 +.kinescopecdn.net
 +.kinopoisk-ru.clstorage.net

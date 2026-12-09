@@ -2,6 +2,8 @@
 +.10jqka.com.cn
 +.17173.com
 +.17173cdn.com
++.1y.com
++.1ycdn.com
 +.21jingji.com
 +.36dianping.com
 +.36kr.com
@@ -34,6 +36,7 @@
 +.bjd.com.cn
 +.bjnews.com.cn
 +.bkeconomy.com
++.bowangcaijing.cn
 +.btime.com
 +.caijing.com.cn
 +.cailianpress.com
@@ -43,8 +46,10 @@
 +.ccidcom.com
 +.ccn.com.cn
 +.ccreports.com.cn
++.cctime.com
 +.cctv.cn
 +.cctv.com
++.cctv.com.cn
 +.cctv4g.com
 +.cctvlib.cn
 +.cctvlib.com.cn
@@ -84,12 +89,15 @@
 +.citv.net.cn
 +.ckxx.net
 +.cls.cn
++.cmgadx.com
 +.cneo.com.cn
 +.cnfol.com
 +.cnfolimg.com
++.cnfood.cn
 +.cnhubei.com
 +.cnmo.com
 +.cnms.net.cn
++.cnpharm.com
 +.cnr.cn
 +.cns.com.cn
 +.cnsimg.net
@@ -124,6 +132,7 @@
 +.danjuanfunds.com
 +.datasheet5.com
 +.dayoo.com
++.dbw.cn
 +.dgtle.com
 +.dianzhenkeji.com
 +.dili360.com
@@ -153,6 +162,7 @@
 +.fromgeek.com
 +.geekbang.org
 +.geekpark.net
++.gelonghui.com
 +.gfan.com
 +.gjgbdszt.cn
 +.gjgbdszt.com.cn
@@ -171,6 +181,8 @@
 +.gxxw.com
 +.gztv.com
 +.haowenti.net
++.hebnews.cn
++.hebrb.cn
 +.heimadata.com
 +.hexin.cn
 +.hexin.com.cn
@@ -188,6 +200,7 @@
 +.huxiu.com
 +.huxiucdn.com
 +.hxnews.com
++.iceo.com.cn
 +.icntvcdn.com
 +.icpcw.com
 +.icswb.com
@@ -218,6 +231,7 @@
 +.it168.com
 +.itc.cn
 +.ithome.com
++.jcrb.com
 +.jfdaily.com
 +.jfdaily.com.cn
 +.jianyuweb.com
@@ -260,6 +274,7 @@
 +.lifeweek.com.cn
 +.livechina.cn
 +.livechina.com
++.mcndata.cn
 +.miercn.com
 +.minapp.com
 +.mnw.cn
@@ -271,6 +286,7 @@
 +.nbd.com.cn
 +.neweekly.com.cn
 +.news.cn
++.newscdn.cn
 +.newsimg.cn
 +.newssc.org
 +.nfpeople.com
@@ -294,6 +310,7 @@
 +.phoenixcenter.cn
 +.pingwest.com
 +.playcool.com
++.przwt.com
 +.qbitai.com
 +.qianlong.com
 +.qianzhan.com
@@ -311,6 +328,7 @@
 +.scgchc.com
 +.sciencenet.cn
 +.scol.com.cn
++.scpublic.cn
 +.scsjb.cn
 +.sctv-tf.com
 +.sctv.com
@@ -321,6 +339,7 @@
 +.shedunews.net
 +.shobserver.cn
 +.shobserver.com
++.shuwen.com
 +.snowballsecurities.com
 +.snxw.com
 +.sohu
@@ -351,6 +370,7 @@
 +.thsi.cn
 +.tianjimedia.com
 +.tidenews.com.cn
++.tidesight.com
 +.tigeek.net.cn
 +.time-weekly.com
 +.timesmedia.com.cn
@@ -360,8 +380,10 @@
 +.tmtsmartrun.com
 +.toodaylab.com
 +.topnews.cn
++.traveldaily.cn
 +.tvcc.cn
 +.tvcc.com.cn
++.upsort.com
 +.vbdata.cn
 +.vcbeat.top
 +.voc.com.cn
@@ -378,6 +400,7 @@
 +.xilu.com
 +.xinhuanet.com
 +.xinhuaxmt.com
++.xinhuazhiyun.com
 +.xinmeng.info
 +.xinmin.cn
 +.xinminweekly.com.cn
@@ -401,6 +424,7 @@
 +.ynet.com
 +.ynet.com.cn
 +.youth.cn
++.yspapp.cn
 +.yundzh.com
 +.yunnan.cn
 +.yzwb.net
@@ -411,6 +435,7 @@
 +.zgjtb.com
 +.zhichanli.com
 +.zhiding.cn
++.zhiguf.com
 +.zjol.com.cn
 +.zjstv.com
 +.zol-img.com.cn

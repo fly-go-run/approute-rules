@@ -139,6 +139,7 @@
 +.finance.ozon.ru
 +.finstarbank.ru
 +.firstprivatebank.com.mm
++.firstrade.com
 +.forabank.ru
 +.forshtadt.ru
 +.fsmone.com
@@ -404,6 +405,7 @@
 +.parsian-bank.com
 +.payment.ru
 +.paypay-bank.co.jp
++.payzonaecom.com
 +.pervbank.ru
 +.phoenix-ca.ru
 +.pikhtabank.ru
@@ -565,6 +567,7 @@
 +.tech26.de
 +.tejaratbank.ir
 +.thbank.ru
++.thinkorswim.com
 +.tigerbbs.cn
 +.tigerbbs.com
 +.time-messenger.ru
@@ -641,6 +644,8 @@
 +.yamagatabank.co.jp
 +.yamaguchibank.co.jp
 +.yamanashibank.co.jp
++.yandex-bank.net
++.yb-payment.ru
 +.yokohamabank.co.jp
 +.yomabank.com
 +.yoobusiness.ru

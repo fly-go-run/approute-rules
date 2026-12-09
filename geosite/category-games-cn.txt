@@ -1,6 +1,9 @@
++.123u.com
 +.17173.com
 +.17173cdn.com
 +.17roco.com
++.1y.com
++.1ycdn.com
 +.3304399.com
 +.3304399.net
 +.37.com
@@ -43,6 +46,7 @@
 +.71acg.com
 +.71acg.net
 +.7k7k.com
++.7road.com
 +.9game.cn
 +.9xgame.com
 +.abdf002.com
@@ -52,6 +56,8 @@
 +.anticheatexpert.com
 +.appeeres.com
 +.arcaea.cn
++.arknights.com
++.arknights.com.cn
 +.astral-vector.com
 +.battlecare.net
 +.bcfmglobal.com
@@ -71,6 +77,7 @@
 +.cdncl.net
 +.cgyouxi.com
 +.changyou.com
++.chunithm.wahlap.com
 +.codm.com
 +.cowlevel.net
 +.cy.com
@@ -95,7 +102,6 @@
 +.gclouddolphin.com
 +.gcloudsdk.com
 +.gcloudsvcs.com
-+.gdtimg.com
 +.goto-game.com
 +.goto-game.mobi
 +.goto-game.net.cn
@@ -113,16 +119,25 @@
 +.hero.com
 +.heroesports.com
 +.herogame.com
++.hgto.cc
 +.hkgcloudcs.com
++.huanle.com
++.hycdn.cn
++.hycdn.com
++.hypergryph.cn
++.hypergryph.com
++.hypergryph.com.cn
++.hypergryph.net
 +.i3839.com
 +.ihappystudio.cn
 +.ihappystudio.com
 +.ihykb.com
 +.img4399.com
-+.in.th
 +.jiaoyimao.cn
 +.jiaoyimao.com
 +.juequling.com
++.juwan.com
++.ku25.com
 +.kurobbs.com
 +.kurogame.com
 +.kurogame.xyz
@@ -133,8 +148,10 @@
 +.laohu.com
 +.ledu.com
 +.leyuansu.com
++.lezi.com
 +.lingxigames.com
 +.longtugame.com
++.lovengame.com
 +.ludosuperstar.cn
 +.ludoworld.net
 +.mahjongai.net
@@ -142,6 +159,7 @@
 +.mahjongcup.com
 +.mahjongcup.net
 +.mail4399.com
++.maimai.wahlap.com
 +.maindown4399.com
 +.me4399.com
 +.metalrevolution.com
@@ -168,6 +186,7 @@
 +.nikkigames.cn
 +.nikkigames.com.cn
 +.nzsiteres.com
++.octavedge.com
 +.papegames.cn
 +.papegames.com
 +.phira.cn
@@ -186,6 +205,8 @@
 +.roblox.qq.com
 +.robloxdev.cn
 +.roco.qq.com
++.ruyi.cn
++.sanguosha.cn
 +.sanguosha.com
 +.sccreator.cn
 +.sccreators.cn
@@ -198,6 +219,8 @@
 +.seasunwbl.com
 +.shengqugames.com
 +.shyxhy.com
++.skland.com
++.skland.net
 +.skydweller.cn
 +.sl916.com
 +.supercellcommunity.cn
@@ -217,6 +240,7 @@
 +.texasholdemcup.cn
 +.texasholdemcup.com
 +.texasholdemcup.net
++.tgk-wcaime.wahlap.com
 +.tgpro.top
 +.tgprocs.net
 +.themisweeps.com
@@ -232,6 +256,8 @@
 +.vrzwk.com
 +.vrzwk.net
 +.vrzwk.top
++.wahlap.net
++.wan.com
 +.wanmei.com
 +.wanwan4399.com
 +.wcbygame.com
@@ -262,6 +288,7 @@
 +.ygduoyi.com
 +.yingxiong.com
 +.yjwujian.cn
++.yokagames.com
 +.yokaverse.com
 +.youba.com
 +.yuanshen.com
@@ -277,6 +304,8 @@
 +.zhuoyou.com
 +.zhuoyuegame.com
 +.zjshulong.com
++.zt-g.com
++.ztgame.com
 +.zx.com
 end-api.shallow.ink
 end.shallow.ink

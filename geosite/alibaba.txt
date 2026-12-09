@@ -32,6 +32,7 @@
 +.alibabacloud.com.my
 +.alibabacloud.com.sg
 +.alibabacloud.com.tw
++.alibabacloudsso.com
 +.alibabacorp.com
 +.alibabadesign.com
 +.alibabadns.com
@@ -90,6 +91,7 @@
 +.alitianji.com
 +.alitrip.com
 +.aliunicorn.com
++.alivecdn.com
 +.aliway.com
 +.aliwork.com
 +.aliwx.com.cn
@@ -187,6 +189,7 @@
 +.hemaos.com
 +.hemashare.cn
 +.hichina.com
++.hmxs.cn
 +.hotfix-api.aliyuncs.com
 +.hupan.com
 +.hzchengdun.com
@@ -246,6 +249,7 @@
 +.maitix.com
 +.mappcloud.com
 +.mashort.cn
++.mayibao.cn
 +.mdeer.com
 +.mei.com
 +.miaostreet.com
@@ -282,6 +286,7 @@
 +.oss-cn-shenzhen.aliyuncs.com
 +.oss-cn-wulanchabu.aliyuncs.com
 +.oss-cn-zhangjiakou.aliyuncs.com
++.oss-enet.aliyuncs.com
 +.oss-eu-central-1.aliyuncs.com
 +.oss-eu-west-1.aliyuncs.com
 +.oss-me-east-1.aliyuncs.com

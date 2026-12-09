@@ -91,7 +91,6 @@
 +.3dstudio.com
 +.3dtin.com
 +.3dtin.net
-+.40shopping.com
 +.466453.com
 +.4beatsbydre.com
 +.5-d.com
@@ -107,7 +106,6 @@
 +.aaagradeheadphones.com
 +.aadrm.cn
 +.aadrm.com
-+.aanaan.com
 +.aapl.tw
 +.aaplimg.com
 +.abc.xyz
@@ -219,7 +217,6 @@
 +.adwords-community.com
 +.adwords.com
 +.adwordsexpress.com
-+.aeasyshop.com
 +.aecexcellence.com
 +.aerospace-cadcam.com
 +.aerospace-design.com
@@ -231,7 +228,6 @@
 +.air-watch.com
 +.airgonetworks.com
 +.airgunstudio.com
-+.airmay.com
 +.airport.brussels
 +.airport.com
 +.airport.eu
@@ -242,7 +238,6 @@
 +.airwatchexpress.com
 +.airwatchqa.com
 +.aiv-cdn.net
-+.ajtalk.com
 +.aka.ms
 +.albeats.com
 +.alchemysynth.com
@@ -267,6 +262,7 @@
 +.alibabacloud.com.my
 +.alibabacloud.com.sg
 +.alibabacloud.com.tw
++.alibabacloudsso.com
 +.alicloud.com
 +.alienware.ae
 +.alienware.at
@@ -443,13 +439,11 @@
 +.angulardart.org
 +.animary.jp
 +.ankarazirvesi2018.com
-+.annstores.net
 +.antenna.co.kr
 +.antiphishing.nl
 +.antiphishing.ru
 +.anydesk.com
 +.aodahl.com
-+.aokwholesale.net
 +.aolcdn.com
 +.aorus.com
 +.aoruszone.cn
@@ -521,6 +515,7 @@
 +.apple-store.net
 +.apple-store.wang
 +.apple-studies.com
++.apple-support.akadns.net
 +.apple-usa.net
 +.apple-watch.com.ru
 +.apple.ae
@@ -544,6 +539,7 @@
 +.apple.co.uk
 +.apple.com
 +.apple.com.af
++.apple.com.akadns.net
 +.apple.com.au
 +.apple.com.bo
 +.apple.com.br
@@ -551,6 +547,7 @@
 +.apple.com.co
 +.apple.com.de
 +.apple.com.do
++.apple.com.edgekey.net
 +.apple.com.gr
 +.apple.com.gy
 +.apple.com.jm
@@ -1203,10 +1200,8 @@
 +.b3itech.cn
 +.babes.com
 +.badaas.com
-+.bag-glasses1.com
 +.bananacall.ru
 +.band.us
-+.bandgirlz.com
 +.bandpage.com
 +.bandwagonhost.com
 +.banksy.tokyo
@@ -1216,9 +1211,7 @@
 +.baselinestudy.com
 +.baselinestudy.org
 +.baterias-hp.com
-+.baxsound.com
 +.bazel.build
-+.bbestmall.com
 +.bdn.dev
 +.beatbd.com
 +.beatbydre2013.com
@@ -1493,12 +1486,12 @@
 +.beget.cloud
 +.beget.com
 +.beget.de
++.beget.email
 +.beget.hosting
 +.beget.pro
 +.beget.ru
 +.beget.tech
 +.begetcdn.cloud
-+.begin-trade.com
 +.behance.net
 +.behindthescreenz.com
 +.bellsouth.net
@@ -1521,7 +1514,6 @@
 +.beyondcore.com
 +.bget.ru
 +.bhent.co.kr
-+.biitii.com
 +.bim-360.com
 +.bim360.com
 +.bim360.net
@@ -1548,6 +1540,7 @@
 +.bingapistatistics.com
 +.bingparachute.com
 +.bingsandbox.com
++.bingstatic.com
 +.bingvisualsearch.com
 +.bingworld.com
 +.binoculus.com
@@ -1637,7 +1630,6 @@
 +.blogspot.tw
 +.blogspot.ug
 +.blogspot.vn
-+.bloommicroventures.com
 +.blueaggrestore.com
 +.bluecloudprod.com
 +.bluefootcms.com
@@ -1648,22 +1640,16 @@
 +.blurams.app
 +.blurams.com
 +.bookmate.ru
-+.bookonsky.net
 +.bookstagram.com
 +.boom.ru
 +.boosty.to
 +.boringcompany.com
-+.bossae.com
 +.boswp.com
 +.botframework.com
 +.botmechanic.io
 +.botorch.org
 +.boxofficemojo.com
 +.braeburncapital.com
-+.brandeasygo.com
-+.brandelectronic.com
-+.brandproducts1688.com
-+.brands098.com
 +.brantect.com
 +.brazilpartneruniversity.com
 +.brazzer.com
@@ -1693,8 +1679,6 @@
 +.burstly.net
 +.burstlyrewards.com
 +.businesscatalyst.com
-+.businesswebwise.com
-+.buy-from-shanghai.com
 +.buyaapl.com
 +.buyaapl.net
 +.buyaltera.com
@@ -1710,8 +1694,6 @@
 +.buyminibeatbox.com
 +.buyoculus.com
 +.buyonlineheadphones.com
-+.buyshoponly.com
-+.buzzardflapper.com
 +.bwh1.net
 +.bwh8.net
 +.bwh81.net
@@ -1850,6 +1832,7 @@
 +.cdkworkshop.com
 +.cdmatech.com
 +.cdn-apple.com
++.cdn-apple.com.akadns.net
 +.cdn-vk.net
 +.cdn-vk.ru
 +.cdninstagram.com
@@ -1913,8 +1896,6 @@
 +.cheapestbeatsdrdre.com
 +.cheapheadphonesland.com
 +.cheapheadphonessale.com
-+.cheapheadsetmall.com
-+.cheapheadsetshop.com
 +.cheapmonsterbeatsbydrdre.com
 +.cheapmonsterbeatsheadsets.com
 +.cheapmonsterbeatssale.com
@@ -1922,18 +1903,13 @@
 +.cheapmonstersbeatsonsale.com
 +.cheapnewbeatsbydre.com
 +.cheapsalemonster.com
-+.cheapshoesvip.com
-+.cheapwireless04.com
 +.cheapwirelessbeats.com
-+.cheerwholesale.us
 +.chef.io
 +.chegg.com
 +.cheggcdn.com
 +.chickstagram.com
-+.chihair-straightener.com
 +.china-autodesk.com
 +.china-facebook.com
-+.chinaclothesstore.com
 +.chinacloud-mobile.cn
 +.chinacloudapi.cn
 +.chinacloudapp.cn
@@ -1954,7 +1930,6 @@
 +.chroniclesec.com
 +.cht.com.tw
 +.chtf.org.tw
-+.ciattackers.com
 +.ciciq.net
 +.cilk.com
 +.cilk.net
@@ -2037,9 +2012,7 @@
 +.clova.ai
 +.clstorage.net
 +.clusterconnection.com
-+.cmhalq.com
 +.cmpaas.com
-+.cnshopin.com
 +.cobatt.com
 +.cobrasearch.com
 +.code-class.ru
@@ -2099,7 +2072,6 @@
 +.covid19rx.org
 +.cozydrdrebeats.com
 +.cpedge.com
-+.cqcorea.com
 +.crankplayer.com
 +.crashlytics.com
 +.createspace.com
@@ -2121,7 +2093,6 @@
 +.cs.co
 +.cs4hs.com
 +.csifund.org
-+.cuffiesaldi.com
 +.cups.online
 +.cups.org
 +.currently.com
@@ -2145,7 +2116,6 @@
 +.dacebook.com
 +.dahl.su
 +.dahlmessenger.com
-+.danemarket.com
 +.danmarkbeatsbydrdre.com
 +.dart.dev
 +.dartlang.org
@@ -2382,7 +2352,6 @@
 +.desktopmovies.net
 +.desktopmovies.org
 +.destinationbim.com
-+.detaliczny.com
 +.detodosparatodos.org
 +.dev-my.com
 +.dev-my.games
@@ -2571,7 +2540,6 @@
 +.dsmynas.com
 +.dsmynas.net
 +.dsmynas.org
-+.dtsell.com
 +.dtv2009offers.com
 +.dtvce.com
 +.duolingo.cn
@@ -2593,13 +2561,11 @@
 +.dzen.ru
 +.dzeninfra.ru
 +.e-estate.jp
-+.earphonescheapest.com
 +.earpod.net
 +.earthdell.com
 +.easic.com
 +.easy-signing.com
 +.ebookforipad.com
-+.ebuyheadphones.com
 +.ecgapp.com.cn
 +.ecgapp.net
 +.echocdn.com
@@ -2655,7 +2621,6 @@
 +.esforce.ru
 +.esmarthealth.com
 +.esopworld.com
-+.etheadphones.com
 +.eueuropeansustainabledesign.net
 +.eurocodesoftware.com
 +.euroipad.com
@@ -2939,7 +2904,6 @@
 +.familyds.com
 +.familyds.net
 +.familyds.org
-+.famosascalvas.com
 +.fanspot.jp
 +.faronics.ca
 +.faronics.co.uk
@@ -3102,8 +3066,6 @@
 +.fracebook.com
 +.francecasquebeatssolde.com
 +.frcasquesbeats.com
-+.free-aa.com
-+.free-sns.com
 +.freeb.com
 +.freebasics.com
 +.freebasics.net
@@ -3122,7 +3084,6 @@
 +.friendfeed-media.com
 +.friendfeed.com
 +.friendfeedmedia.com
-+.frishoes.com
 +.frontrow.com
 +.frontrow.com.cn
 +.froogle.com
@@ -3181,6 +3142,7 @@
 +.geforce.com
 +.geforce.com.tw
 +.gemfire.net
++.gemma.ai
 +.genetic-technologies.am
 +.geneticconstructor.com
 +.genotek.am
@@ -3278,7 +3240,6 @@
 +.globalsigncdn.com
 +.gmail
 +.gmail.com
-+.gmnetworks.net
 +.gmo
 +.gmo-aozora.com
 +.gmo-app.jp
@@ -3333,7 +3294,6 @@
 +.gonglchuangl.net
 +.goo.gl
 +.good-apps.jp
-+.goodsdunk.net
 +.goodsrv.de
 +.goog
 +.googel.com
@@ -3673,20 +3633,12 @@
 +.hddirectv.com
 +.hdinsightservices.cn
 +.hdrplusdata.org
-+.headphonepubs.com
-+.headphones-cool.com
 +.headphones-dre.com
 +.headphones-outlet-online.com
 +.headphonesbeatsaudio.com
 +.headphonesbeatsbydre.com
 +.headphoneses.com
-+.headphoneshome.com
-+.headphoneshotsales.com
-+.headphonesol.com
 +.headphonesretailer.com
-+.headphonessupply.com
-+.headphonezip.com
-+.headset987.com
 +.healthreach.hk
 +.hebiphone.com
 +.hellokittybeats.com
@@ -3727,13 +3679,12 @@
 +.highdefinitionbeatsbydre.com
 +.hindiweb.com
 +.hinet.net
-+.hipaa6020.com
-+.hipzoom.net
 +.hkbn.com.hk
 +.hkbn.net
 +.hkbnes.net
 +.hkcircleapp.com
 +.hkcsl.com
++.hkt
 +.hkt-enterprise.com
 +.hkt-eye.com
 +.hkt.com
@@ -3747,7 +3698,6 @@
 +.homestylerapp.com
 +.homestylernews.com
 +.hominis.media
-+.honawalaan.com
 +.hopstop.tv
 +.horizontal-llc.com
 +.horizontal-systems.com
@@ -3763,7 +3713,6 @@
 +.hotmail.org
 +.hotmonsterbeats.com
 +.hotsrv.de
-+.hottestheadphonesonline.com
 +.howtogetmo.co.uk
 +.howtohackfacebook-account.com
 +.hp-imagine.com
@@ -3892,7 +3841,6 @@
 +.hpwallart.com
 +.hpwellnesscentral.com
 +.hpwsn.com
-+.hrsaz.com
 +.hrtek.ru
 +.hsfacebook.com
 +.hsm-works.com
@@ -3950,9 +3898,10 @@
 +.icloud-isupport.com
 +.icloud-sandbox.com
 +.icloud.ch
-+.icloud.cn
 +.icloud.com
++.icloud.com.akadns.net
 +.icloud.com.cn
++.icloud.com.edgekey.net
 +.icloud.de
 +.icloud.ee
 +.icloud.fi
@@ -4043,7 +3992,6 @@
 +.ig.me
 +.igcdn.com
 +.igoogle.com
-+.igoshopping.net
 +.igsonar.com
 +.igtv.com
 +.ikids.com
@@ -4051,7 +3999,6 @@
 +.ilife.eu
 +.ilife.gr
 +.ilife.wang
-+.illianacomputerrecycling.com
 +.imac-apple.com
 +.imac-applecomputer.com
 +.imac.co
@@ -4086,7 +4033,6 @@
 +.imstagram.com
 +.imtagram.com
 +.inbox.ru
-+.incentivetravelgifts.com
 +.indiaipad.com
 +.infoq.jp
 +.infraworks.com
@@ -4434,7 +4380,6 @@
 +.iphone5casescovers.com
 +.iphone5s5case.com
 +.iphoneacessorios.com.br
-+.iphonecase2013.com
 +.iphonecase5.com
 +.iphonecases100.com
 +.iphonecases5.com
@@ -4498,7 +4443,6 @@
 +.ird.co.jp
 +.ischool.com
 +.iskoot.com
-+.islamiccenterofnewlondon.com
 +.isomorphiclabs.com
 +.istent.co.kr
 +.istorytell.com
@@ -4646,7 +4590,6 @@
 +.keytransparency.foo
 +.keytransparency.org
 +.kgslb.com
-+.kickshatchannel.com
 +.kidgrid.tv
 +.killercb.ru
 +.kindle
@@ -4678,7 +4621,6 @@
 +.knoxemm.com
 +.kobbeatssbydredk.com
 +.koddobra.ru
-+.kopfhorergunstigshop.com
 +.koukoku.jp
 +.kpinsurances.com
 +.krosspictures.com
@@ -4701,9 +4643,7 @@
 +.le-direct.tv
 +.learningfreedomandtheweb.org
 +.leavinghpinc.com
-+.leecountytimes.com
 +.lerna.ru
-+.lexuemei.com
 +.lg.com
 +.lgappstv.com
 +.lge.co.kr
@@ -4774,12 +4714,11 @@
 +.lovemarca.com
 +.lovina.app
 +.lrfdsoftware.com
-+.luckyissue.com
++.ls-apple.com.akadns.net
 +.luckysrv.de
 +.lunchwithpype.com
 +.lvcampaign.com
 +.lync.cn
-+.lyzsxx.com
 +.m.me
 +.m12.vc
 +.m2m.com
@@ -4853,7 +4792,6 @@
 +.makeappli.jp
 +.makebettercode.com
 +.makecode.org
-+.makeeu.com
 +.makeitopen.com
 +.makeitrealcontest.com
 +.makerepeater.jp
@@ -4861,7 +4799,6 @@
 +.makeshop.jp
 +.makingstartshere.com
 +.maktoob.com
-+.mallheadphone.com
 +.managedmeetingrooms.com
 +.management-azure-devices-int.net
 +.management-azure-devices-provisioning.cn
@@ -4907,7 +4844,6 @@
 +.mayauser.net
 +.mayavisualization.com
 +.mbeats-tech.com
-+.mbheadphone.com
 +.mcchcdn.com
 +.mcisco.com
 +.mcrouter.net
@@ -4932,11 +4868,14 @@
 +.meetfasttrack.com
 +.meetsmartbook.com
 +.meetyourdevices.com
++.megafon.cloud
 +.megafon.com
 +.megafon.ru
 +.megafonpro.ru
 +.megamon.co.kr
++.megapbx.ru
 +.megasrv.de
++.megatech-it.ru
 +.melon.com
 +.memealerts.com
 +.men.com
@@ -4951,6 +4890,7 @@
 +.messengerdevelopers.com
 +.meta.ai
 +.meta.com
++.metaaiusercontent.com
 +.metaaivm.com
 +.metabora.io
 +.metacloud.com
@@ -4959,6 +4899,7 @@
 +.mfg-inspector.com
 +.mgfn.ru
 +.mgmt-azure-api.cn
++.mgts.ru
 +.michill.jp
 +.microbit.org
 +.microsoft
@@ -5082,7 +5023,6 @@
 +.microsofttranslator-int.cn
 +.microsofttranslator.com
 +.microsoftuwp.com
-+.micstl.com
 +.midentsolutions.com
 +.mikrotik.com
 +.mimistudio.com
@@ -5115,6 +5055,7 @@
 +.mobile-icq.com
 +.mobilefacebook.com
 +.mobileicq.com
++.mobileid.ru
 +.mobilemarketo.com
 +.mobileme.dk
 +.mobileview.page
@@ -5188,14 +5129,12 @@
 +.monsterdrebeats-usa.com
 +.monsterdrebeats-usa.net
 +.monsterheadphone.net
-+.monsterproduct.net
 +.monstersbeatbydres.com
 +.monstersdebea.com
 +.monstershopcheapbeats.net
 +.moodstocks.com
 +.moov.hk
 +.more.tv
-+.moreheadphones.com
 +.morewithautodesk.com
 +.morphcharts.com
 +.motiongraphicsandmore.com
@@ -5286,6 +5225,7 @@
 +.msfteducation.ca
 +.msftncsi.com
 +.msftnet.org
++.msftstatic.com
 +.msgamesresearch.com
 +.msgamestudios.com
 +.mshome.net
@@ -5320,6 +5260,7 @@
 +.mtsdengi.ru
 +.mtsmedia.ru
 +.mudbox3d.com
++.multifon.ru
 +.multiplydiversity.com
 +.muse.ai
 +.musickit.net
@@ -5401,7 +5342,6 @@
 +.nbabot.net
 +.ncloud.com
 +.near.by
-+.neborder.com
 +.negozimonsterbeats.com
 +.negoziomonsterbeats.com
 +.neicad.com
@@ -5436,13 +5376,10 @@
 +.new.day
 +.new2fea.com
 +.newbeatsblackfriday.com
-+.newbemany.com
 +.newdrediscount.com
 +.newestbeatsbydre.com
-+.newlysprung.net
 +.newmonst1erbeatsto1re.com
 +.newmonsterbeatsheadphones.com
-+.newschristmasshopping.com
 +.newsfeed.com
 +.newtofea.com
 +.newton.com
@@ -5452,13 +5389,11 @@
 +.nextgenerationcenter.com
 +.nextstop.com
 +.nexus
-+.nflhotsalejerseys.com
 +.nginxconfig.io
 +.nheos.com
 +.nhncorp.jp
 +.nic.ru
 +.nicesrv.de
-+.nicesshop.net
 +.nichost.ru
 +.niosii.com
 +.niosii.net
@@ -5534,6 +5469,7 @@
 +.o365weve-dev.com
 +.o365weve-ppe.com
 +.o365weve.com
++.o7.com
 +.oath.cloud
 +.oath.com
 +.oauthz.com
@@ -5565,7 +5501,6 @@
 +.odnoklassniki.lv
 +.odnoklassniki.ru
 +.odnoklassniki.tj
-+.offerairjordanlebron.com
 +.office
 +.office.com
 +.office.net
@@ -5581,7 +5516,6 @@
 +.officialdrdre.com
 +.officialheadphone.com
 +.offrezdesipods.com
-+.ogameblog.com
 +.ogp.me
 +.ok.me
 +.ok.ru
@@ -5621,6 +5555,7 @@
 +.oneworldmanystories.com
 +.oninstagram.com
 +.onkakao.net
++.onlime.ru
 +.online-deals.net
 +.online-instagram.com
 +.onlineapplestore.com
@@ -5629,7 +5564,6 @@
 +.onlyiphone5case.com
 +.onmschina.cn
 +.onsalekey.com
-+.onsaletrend.com
 +.ootbstudio.co.kr
 +.openamt.com
 +.openapiplatform.com
@@ -5663,6 +5597,7 @@
 +.oracleimg.com
 +.oracleinfinity.io
 +.orbitera.com
++.origin-apple.com.akadns.net
 +.orithegame.com
 +.orthopaedic-cadcam.com
 +.orthotics-cadcam.com
@@ -5703,12 +5638,12 @@
 +.pastahealth.com
 +.patentgold.net
 +.patenttruth.org
-+.paulsimon-music.com
 +.paxlicense.org
 +.paygonline.com
 +.payroll.com
 +.pbiwebcontent.cn
 +.pc.com
++.pccw
 +.pccw.com
 +.pccwglobal.com
 +.pccwsolutions.com
@@ -5716,8 +5651,6 @@
 +.pentium.com
 +.pentium.net
 +.pepabo.com
-+.perfectkickz.net
-+.personeelsland.com
 +.phncdn.com
 +.photolia.net
 +.photoshop.com
@@ -5727,8 +5660,6 @@
 +.picasaweb.com
 +.picasaweb.net
 +.picasaweb.org
-+.picknicekicks.net
-+.pickshoesclothes.com
 +.picnik.com
 +.pillbeatsblackfridaysale.com
 +.pintool.com
@@ -5761,7 +5692,6 @@
 +.plug.game
 +.pmem.org
 +.pmem.us
-+.pocketbiketrader.com
 +.pointtown.com
 +.polymer-project.org
 +.polymerproject.org
@@ -5840,6 +5770,7 @@
 +.publicsuffix.org
 +.publishproxy.com
 +.pullstring.net
++.push-apple.com.akadns.net
 +.pushgrow.io
 +.pv-cdn.net
 +.pwabuilder.com
@@ -5922,7 +5853,6 @@
 +.razersynapse.com
 +.razerzone.com
 +.razerzone.jp
-+.rbsgr.com
 +.rdtcdn.com
 +.reachtheworldonfacebook.com
 +.react.com
@@ -5943,7 +5873,6 @@
 +.redtube.com.br
 +.redtubepremium.com
 +.redzonechannel.com
-+.reform-apple.com
 +.reg.cloud
 +.reg.com
 +.reg.ru
@@ -5955,8 +5884,6 @@
 +.renshu.com
 +.repo.new
 +.report-megafon.ru
-+.repsneakermall.com
-+.repswing.com
 +.researchandcare.org
 +.researchintel.com
 +.researchkit.cn
@@ -5982,6 +5909,7 @@
 +.rocksdb.net
 +.rocksdb.org
 +.rostaxi.org
++.rostelecom-rb.ru
 +.rostelecom.ru
 +.route53.cn
 +.routerboard.com
@@ -6011,7 +5939,6 @@
 +.sahabatsetiasmartone.com
 +.salebeatslasteststyle4you.com
 +.saleblackfridaydrebeats.com
-+.salecheaphandbags.com
 +.salesforce-setup.com
 +.salesforce-sites.com
 +.salesforce.com
@@ -6019,7 +5946,6 @@
 +.salesforceiq.com
 +.salesforceliveagent.com
 +.salesforcemarketingcloud.com
-+.samebags.com
 +.samsung
 +.samsung.com
 +.samsung.com.cn
@@ -6060,7 +5986,6 @@
 +.sandisk.nl
 +.sandisk.sg
 +.sankie.net
-+.sanvaras.com
 +.savethedate.foo
 +.savoycomputing.com
 +.sayeasy.eu
@@ -6073,7 +5998,6 @@
 +.scea.com
 +.scene7.com
 +.schemer.com
-+.scnshop.cc
 +.scpic.net
 +.screenwisetrends.com
 +.screenwisetrendspanel.com
@@ -6131,8 +6055,6 @@
 +.shedevrum.ru
 +.sheets.new
 +.shisho.dev
-+.shoers.com
-+.shoestop2.com
 +.shop-headphones.net
 +.shop-pro.jp
 +.shopalienware.com
@@ -6142,8 +6064,6 @@
 +.shopdrebeats.com
 +.shopfacebook.com
 +.shopmonsterbeats.com
-+.shopping-days.net
-+.shoppinguheadphones.com
 +.shotgridsoftware.com
 +.shotgridstudio.com
 +.shotguncloud.com
@@ -6217,9 +6137,6 @@
 +.snapkit.co
 +.snapseed.com
 +.snapvolumes.com
-+.sneaker666.com
-+.sneakerpage.net
-+.sneakerskick.com
 +.snow.me
 +.snowcorp.com
 +.so-net.ne.jp
@@ -6336,7 +6253,6 @@
 +.sonyprotechnosupport.co.jp
 +.sonystoragemedia.co.jp
 +.sonytc.co.jp
-+.soso7778.com
 +.sourcecraft.dev
 +.sovcloud-mx.cn
 +.sovcloud-static.cn
@@ -6347,10 +6263,9 @@
 +.spaceship.com
 +.spacex.com
 +.spcc-sp.com
-+.specialtyheadphones.com
++.spd-mgts.ru
 +.speedtest.com.hk
 +.spektral.cc
-+.spiritclubs.com
 +.splunk.com
 +.spo-msedge.net
 +.sportmail.ru
@@ -6402,16 +6317,12 @@
 +.stxmosquitoproject.org
 +.submittal-log.com
 +.successwithteams.com
-+.sulwerphoto.com
 +.summerstage.ru
 +.summitceo.ru
 +.sun.com
 +.sundanceignite2016.com
 +.sundayready.com
-+.sunglassessale2014.com
-+.superearsenjoy.com
 +.supersrv.de
-+.supplybestjerseys.com
 +.support-uber.com
 +.supportfacebook.com
 +.surface.com
@@ -6442,14 +6353,12 @@
 +.synologyupdate.com
 +.sysinternals.com
 +.szcheapmonsterheadphones.com
-+.szwinnertechnology.com
 +.t-msedge.net
 +.t-splines.com
 +.t2.ru
 +.tail-f.com
 +.tailf.com
 +.tailwindtraders.com
-+.takegoto.com
 +.talantix.ru
 +.tamtam.chat
 +.tandberg-china.com
@@ -6513,7 +6422,6 @@
 +.theinventionworks.com
 +.theinventionworks.net
 +.thequestion.ru
-+.theuab.net
 +.thinkboxsoftware.com
 +.thinkdifferent.us
 +.thinkquarterly.co.uk
@@ -6559,7 +6467,6 @@
 +.toycadcam.com
 +.trace-flow.ru
 +.tracking-location.com
-+.tradevip1.com
 +.trafficmanager.cn
 +.trafficmanager.net
 +.translatetheweb.com
@@ -6583,7 +6490,6 @@
 +.tsi.ai
 +.tspline.com
 +.tsplines.com
-+.tteshop.com
 +.tube8.com
 +.tube8.fr
 +.tubemogul.com
@@ -6661,7 +6567,6 @@
 +.unfiltered.news
 +.universalscalablefirmware.org
 +.unlocklimitlesslearning.com
-+.unstyle.us
 +.upfrontcfd.com
 +.upfrontfea.com
 +.uplinq.com
@@ -6680,7 +6585,6 @@
 +.uweb.ru
 +.uwn.com
 +.uwpcommunitytoolkit.com
-+.v-has.com
 +.v.ps
 +.v8.dev
 +.v8project.org
@@ -6753,6 +6657,7 @@
 +.vfabric.net
 +.vfsforgit.com
 +.vfsforgit.org
++.vibes.ai
 +.videobreakdown.com
 +.videochampion.com
 +.videoindexer.ai
@@ -6760,8 +6665,6 @@
 +.viewpointsfromfacebook.com
 +.vip-beats.com
 +.vipbeatsbydre.com
-+.vipheadphones.com
-+.vipshoes2.com
 +.viqeo.tv
 +.viqeotv.com
 +.viriondb.com
@@ -6895,7 +6798,6 @@
 +.waccas.com
 +.wadax.ne.jp
 +.wallet.com
-+.wasdj.com
 +.wattpad.com
 +.waymo.com
 +.waze.com
@@ -6970,10 +6872,6 @@
 +.wholefoodsmarket.com
 +.wholekidsfoundation.org
 +.wholeplanetfoundation.org
-+.wholesale-exporter1.com
-+.wholesalediscountpurses.com
-+.wholesalefine.com
-+.wholesaleonlinemart.com
 +.whychoosehorizon.com
 +.whychooseview.com
 +.whychoosevmwareeuc.com
@@ -7024,7 +6922,6 @@
 +.workspaceair.com
 +.workspaceone.com
 +.workstations.tv
-+.worldcoinpay.com
 +.worldhack.com
 +.worldsecureemail.com
 +.worldsecuresystems.com
@@ -7103,6 +7000,7 @@
 +.xn--cg4bki
 +.xn--czrs0t4phtr3a.cn
 +.xn--d1acpjx3f.xn--p1ai
++.xn--e1aapchhekkk.xn--p1ai
 +.xn--e1aigb.xn--p1ai
 +.xn--fiqs8sxootzz.cn
 +.xn--fiqs8sxootzz.xn--hxt814e
@@ -7364,7 +7262,6 @@
 +.yandexlyceum.ru
 +.yandexmetrica.com
 +.yandexwebcache.net
-+.yandexwebcache.org
 +.yango-ads.com
 +.yango-b2b.com
 +.yango-team.com
@@ -7382,8 +7279,10 @@
 +.yastat.net
 +.yastatic-net.ru
 +.yastatic.net
++.yb-payment.ru
 +.yccdn.ru
 +.yclients.com
++.yclients.ru
 +.ydb.tech
 +.yho.com
 +.yimg.com
@@ -7602,31 +7501,18 @@
 +.zuckerberg.com
 +.zuckerberg.net
 +.zukunftswerkstatt.de
-adcdownload.apple.com.akadns.net
 adobeereg.com
-apple.com.akadns.net
 apps5.oingo.com
+aurora-customization-usw2.lithium.com
 avail.googleflights.net
 cdn.globalsigncdn.com.cdn.cloudflare.net
 cdn.js7k.com
-cds.apple.com.akadns.net
-certs-lb.apple.com.akadns.net
 cisco.evergage.com
 ciscolivehls-i.akamaihd.net
-cl1-cdn.origin-apple.com.akadns.net
-cl2-cdn.origin-apple.com.akadns.net
 cl2.apple.com.edgekey.net.globalredir.akadns.net
-cl3-cdn.origin-apple.com.akadns.net
-cl4-cdn.origin-apple.com.akadns.net
-cl5-cdn.origin-apple.com.akadns.net
 clickserve.cc-dt.com
-clientflow.apple.com.akadns.net
-configuration-lb.ls-apple.com.akadns.net
-configuration.apple.com.akadns.net
-crl-lb.apple.com.akadns.net
 crl.versign.net
 dartsearch-cn.net
-dd-cdn.origin-apple.com.akadns.net
 faronics.kayako.com
 fbcdn-a.akamaihd.net
 github-api.arkoselabs.com
@@ -7636,31 +7522,19 @@ googleapis-cn.com
 googleapps-cn.com
 googleflights-cn.net
 gsp4-cn.ls.apple.com.edgekey.net.globalredir.akadns.net
-gspe19-2-cn-ssl.ls-apple.com.akadns.net
-gspe19-cn.ls-apple.com.akadns.net
 gstatic-cn.com
 gtm.oasisfeng.com
 hpstore.corpmerchandise.com
 images.apple.com.edgekey.net.globalredir.akadns.net
 img-prod-cms-rt-microsoft-com.akamaized.net
 img-s-msn-com.akamaized.net
-init-p01md-lb.push-apple.com.akadns.net
-init-p01st-lb.push-apple.com.akadns.net
-init-s01st-lb.push-apple.com.akadns.net
-init.gc-lb.apple.com.akadns.net
-iphone-ld.origin-apple.com.akadns.net
 kp-config-smart-tv.akamaized.net
-mesu-cdn.apple.com.akadns.net
-mesu-china.apple.com.akadns.net
 mozilla-ohttp.fastly-edge.com
 mozilla.map.fastly.net
 mwf-service.akamaized.net
 officecdn-microsoft-com.akamaized.net
 ood.opsource.net
-oscdn.origin-apple.com.akadns.net
 p-events-delivery.akamaized.net
-prod-support.apple-support.akadns.net
-push-apple.com.akadns.net
 qiao-cn.com
 qpx.googleflights.net
 recaptcha-cn.net
@@ -7672,20 +7546,9 @@ sni1dcb6gl.wpc.edgecastcdn.net
 statics-marketingsites-eas-ms-com.akamaized.net
 statics-marketingsites-eus-ms-com.akamaized.net
 statics-marketingsites-wcus-ms-com.akamaized.net
-stocks-sparkline-lb.apple.com.akadns.net
-store.apple.com.edgekey.net
 store.apple.com.edgekey.net.globalredir.akadns.net
-store.storeimages.apple.com.akadns.net
-support-china.apple-support.akadns.net
-swcatalog-cdn.apple.com.akadns.net
-swdist.apple.com.akadns.net
-swscan-cdn.apple.com.akadns.net
 teamviewer.com.cdn.cloudflare.net
-updates-http.cdn-apple.com.akadns.net
-valid.origin-apple.com.akadns.net
 vsmarketplacebadge.apphb.com
-weather-data.apple.com.akadns.net
-www-cdn.icloud.com.akadns.net
 www.apple.com.edgekey.net.globalredir.akadns.net
 www.destinationurl.com
 www.pxcc.com

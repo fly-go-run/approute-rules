@@ -19,6 +19,7 @@
 +.accesspoint.uz
 +.acmvid.com
 +.actualidad-rt.com
++.admkamyshin.info
 +.adsadvisor.io
 +.adygtelecom.com
 +.ahilesva.info
@@ -49,11 +50,13 @@
 +.bank131.com
 +.baranky.com
 +.bargipsy.com
++.barnaul.org
 +.beeline.tv
 +.beget.app
 +.beget.cloud
 +.beget.com
 +.beget.de
++.beget.email
 +.beget.hosting
 +.beget.pro
 +.beget.tech
@@ -122,6 +125,7 @@
 +.dert.tech
 +.dev-my.com
 +.dev-my.games
++.devmachine.ai
 +.dodois.com
 +.dodois.io
 +.dodopizza.com
@@ -212,6 +216,7 @@
 +.gismeteo.st
 +.gogettaxi.org
 +.goicq.org
++.goodline.info
 +.gorzdrav.org
 +.goup.ai
 +.gramotei.online
@@ -277,6 +282,7 @@
 +.icqvideo.com
 +.ideco.dev
 +.it-territory.com
++.ivi.tv
 +.ivicdn.tv
 +.ixbt.com
 +.ixbt.games
@@ -337,8 +343,11 @@
 +.kaspersky.ro
 +.kaspersky.rs
 +.kaspersky.se
++.kaspiysk.org
++.kchr.info
 +.keyboardmen.com
 +.khangar.net
++.khural.org
 +.kinescopecdn.net
 +.kinorium.com
 +.knightspeak.com
@@ -361,6 +370,8 @@
 +.medrocket.me
 +.medsi.com
 +.medsi.pro
++.megabitus.com
++.megafon.cloud
 +.megafon.com
 +.megamarket.tech
 +.mel.fm
@@ -387,6 +398,7 @@
 +.mpgw-my.com
 +.mradx.net
 +.mts-ws.net
++.murom.info
 +.mvk.com
 +.my-manager-account.com
 +.my.com
@@ -406,6 +418,9 @@
 +.ngenix.net
 +.noticias-rt.com
 +.notimundo.press
++.novoshakhtinsk.org
++.ntagil.org
++.o7.com
 +.odnoklasniki.by
 +.odnoklasniki.ua
 +.odnoklassniki.am
@@ -423,7 +438,9 @@
 +.okolo.app
 +.opennet.dev
 +.oskelly.co
++.oskol.city
 +.ostin.com
++.otzovik.com
 +.ozon.app
 +.ozon.by
 +.ozon.com
@@ -450,9 +467,11 @@
 +.ozonru.me
 +.ozonusercontent.com
 +.paywb.com
++.payzonaecom.com
 +.perekrestok.com
 +.pixonic.com
 +.pobeda.page
++.podryad.tv
 +.polza.ai
 +.popmechanic.io
 +.poudobnee.com
@@ -476,6 +495,7 @@
 +.rbsuat.com
 +.rbth.com
 +.reaviz.com
++.redcom.net
 +.reg.cloud
 +.reg.com
 +.renins.com
@@ -539,6 +559,7 @@
 +.ru.ccb.com
 +.ru.com
 +.ru.net
++.rubtsovsk.org
 +.rugpt.io
 +.ruhub.tv
 +.runewsrt.com
@@ -593,6 +614,7 @@
 +.smena.cafe
 +.smotreshka.tv
 +.sn-esp.site
++.sobranie.info
 +.sokolov.io
 +.sourcecraft.dev
 +.spasibo.digital
@@ -686,6 +708,7 @@
 +.unirest.tech
 +.userapi.com
 +.usocial.pro
++.vigo.tech
 +.vimu.tv
 +.viqeo.tv
 +.viqeotv.com
@@ -842,7 +865,6 @@
 +.yandexgo.com
 +.yandexmetrica.com
 +.yandexwebcache.net
-+.yandexwebcache.org
 +.yango-ads.com
 +.yango-b2b.com
 +.yango-team.com
@@ -865,6 +887,8 @@
 +.yndx.net
 +.youla.io
 +.yourgood.app
++.zapishu.me
++.zsttk.net
 +.zvuk-b2b.com
 +.zvuk.com
 kp-config-smart-tv.akamaized.net

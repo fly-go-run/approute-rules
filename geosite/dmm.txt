@@ -4,6 +4,7 @@
 +.dmm.com
 +.dmmapis.com
 +.dmmrex.com
++.fanza.jp
 +.fout.jp
 +.gmossp-sp.jp
 +.i-mobile.co.jp

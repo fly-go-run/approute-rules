@@ -10,9 +10,13 @@
 +.openai.com
 +.openai.com.cdn.cloudflare.net
 +.openai.org
++.openaimerge.com
++.searchgpt.com
 +.sora.com
 +.turn.livekit.cloud
 browser-intake-datadoghq.com
+o207216.ingest.sentry.io
+o207216.ingest.us.sentry.io
 o33249.ingest.sentry.io
 o33249.ingest.us.sentry.io
 openai.qualtrics.com

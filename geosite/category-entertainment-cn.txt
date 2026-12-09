@@ -1,4 +1,5 @@
 +.11222.cn
++.123u.com
 +.13a.com
 +.17173.com
 +.17173cdn.com
@@ -10,6 +11,8 @@
 +.1958xy.com
 +.1kkk.com
 +.1xhh.cn
++.1y.com
++.1ycdn.com
 +.3304399.com
 +.3304399.net
 +.37.com
@@ -59,6 +62,7 @@
 +.71acg.net
 +.71edge.com
 +.7k7k.com
++.7road.com
 +.91q.com
 +.97ting.com
 +.9game.cn
@@ -105,6 +109,8 @@
 +.anticheatexpert.com
 +.appeeres.com
 +.arcaea.cn
++.arknights.com
++.arknights.com.cn
 +.astral-vector.com
 +.atianqi.com
 +.awemeughun.com
@@ -187,7 +193,9 @@
 +.chatwrite.net
 +.chatxiaoxiang.com
 +.chatyuewen.cn
++.chinahpsy.com
 +.chuapp.com
++.chunithm.wahlap.com
 +.cibn.cc
 +.cibntv.net
 +.ciweimao.com
@@ -338,6 +346,7 @@
 +.gameres.com
 +.gamersky.com
 +.gamewower.com
++.gaoshouyou.com
 +.gcloudcs.com
 +.gcloudcstest.com
 +.gcloudcstestonly.com
@@ -345,7 +354,6 @@
 +.gcloudsdk.com
 +.gcloudsvcs.com
 +.gcores.com
-+.gdtimg.com
 +.gifshow.com
 +.gitv.cn
 +.gitv.tv
@@ -375,6 +383,7 @@
 +.hero.com
 +.heroesports.com
 +.herogame.com
++.hgto.cc
 +.hifuntv.com
 +.hitv.com
 +.hkgcloudcs.com
@@ -384,6 +393,7 @@
 +.hongxiu.com
 +.hotread.com
 +.huajiao.com
++.huanle.com
 +.huasheng.cn
 +.hunaniptv.com
 +.hunantv.com
@@ -404,7 +414,13 @@
 +.huoshanzhibo.com
 +.huoshanzhibo.net
 +.huya.com
++.hycdn.cn
++.hycdn.com
 +.hypercachenode.com
++.hypergryph.cn
++.hypergryph.com
++.hypergryph.com.cn
++.hypergryph.net
 +.hzdtv.tv
 +.hzman.net
 +.i3839.com
@@ -434,7 +450,6 @@
 +.img-space.com
 +.img4399.com
 +.imgo.tv
-+.in.th
 +.inke.cn
 +.inkuai.com
 +.inkwai.com
@@ -447,6 +462,8 @@
 +.jiuyue919.com
 +.jjwxc.net
 +.juequling.com
++.juwan.com
++.juxia.com
 +.jvcsmart.cn
 +.jvcsmart.com.cn
 +.kajicam.com
@@ -462,6 +479,7 @@
 +.kskwai.com
 +.kspkg.com
 +.ktv.com
++.ku25.com
 +.ku6.com
 +.ku6cdn.com
 +.ku6img.com
@@ -517,12 +535,14 @@
 +.letvcdn.com
 +.letvimg.com
 +.leyuansu.com
++.lezi.com
 +.lifexue.com
 +.lingxigames.com
 +.lizhi.fm
 +.lizhifm.com
 +.lizhiinc.com
 +.longtugame.com
++.lovengame.com
 +.lrts.me
 +.lsplayer.com
 +.ludosuperstar.cn
@@ -537,6 +557,7 @@
 +.mahjongcup.com
 +.mahjongcup.net
 +.mail4399.com
++.maimai.wahlap.com
 +.maindown4399.com
 +.mamecn.com
 +.manben.com
@@ -599,6 +620,7 @@
 +.novelfmstatic.com
 +.novelfmvod.com
 +.nzsiteres.com
++.octavedge.com
 +.open-douyin.com
 +.papegames.cn
 +.papegames.com
@@ -657,6 +679,8 @@
 +.rrmj.plus
 +.rrsp.app
 +.rrsp.com.cn
++.ruyi.cn
++.sanguosha.cn
 +.sanguosha.com
 +.sao.cn
 +.saolife.com
@@ -671,6 +695,7 @@
 +.seasunwbl.com
 +.sfacg.com
 +.sgamer.com
++.shengfm.cn
 +.shengqugames.com
 +.shoutanjjj.com
 +.showstart.com
@@ -682,6 +707,8 @@
 +.shuqistat.com
 +.shyxhy.com
 +.singworld.net
++.skland.com
++.skland.net
 +.skydweller.cn
 +.sl916.com
 +.smgbb.cn
@@ -712,6 +739,7 @@
 +.texasholdemcup.com
 +.texasholdemcup.net
 +.tgbus.com
++.tgk-wcaime.wahlap.com
 +.tgpro.top
 +.tgprocs.net
 +.th-music.com
@@ -743,6 +771,8 @@
 +.vrzwk.net
 +.vrzwk.top
 +.vsread.com
++.wahlap.net
++.wan.com
 +.wanmei.com
 +.wanwan4399.com
 +.wasu.cn
@@ -806,6 +836,7 @@
 +.yjwujian.cn
 +.ykimg.com
 +.yo9.com
++.yokagames.com
 +.yokaverse.com
 +.youba.com
 +.youku.com
@@ -826,6 +857,7 @@
 +.yximgs.com
 +.yxwsgame.com
 +.yy.com
++.yyeshop.cn
 +.yysls.cn
 +.yystatic.com
 +.yystv.cn
@@ -839,6 +871,8 @@
 +.zhuoyuegame.com
 +.zjshulong.com
 +.zongheng.com
++.zt-g.com
++.ztgame.com
 +.zx.com
 ads3-normal-hl.zijieapi.com
 ads3-normal.zijieapi.com

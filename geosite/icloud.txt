@@ -7,9 +7,10 @@
 +.icloud-isupport.com
 +.icloud-sandbox.com
 +.icloud.ch
-+.icloud.cn
 +.icloud.com
++.icloud.com.akadns.net
 +.icloud.com.cn
++.icloud.com.edgekey.net
 +.icloud.de
 +.icloud.ee
 +.icloud.fi
@@ -50,4 +51,3 @@
 +.myicloud.net
 +.mylcloud.net
 +.wwwicloud.com
-www-cdn.icloud.com.akadns.net

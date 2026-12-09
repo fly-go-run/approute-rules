@@ -13,6 +13,7 @@
 +.activision.com
 +.activisionblizzard.com
 +.activisionblizzardmedia.com
++.amdgaming.com
 +.amiibo.com
 +.anthemgame.com
 +.anthemthegame.com
@@ -100,6 +101,7 @@
 +.curseforge.com
 +.cyberpunk.net
 +.cygames.co.jp
++.cygames.com
 +.cygames.jp
 +.daoc.net
 +.darkageofcamelot.com
@@ -181,6 +183,7 @@
 +.faceit-cdn.net
 +.faceit.com
 +.fanatical.com
++.fce.gg
 +.ficgs.com
 +.fifastreet.com
 +.fifastreet3.com
@@ -292,6 +295,9 @@
 +.learnwithleague.com
 +.legendofzelda.cn
 +.legendofzelda.com.cn
++.limbuscompany.global
++.limbuscompanyapi.com
++.limbuscompanycdn.org
 +.lol-europe.com
 +.lolclub.org
 +.lolespor.com
@@ -482,6 +488,7 @@
 +.priconne-redive.jp
 +.prismlauncher.org
 +.projectapex.com
++.projectmoon.studio
 +.protondb.com
 +.pubg.com
 +.pvp.net
@@ -576,10 +583,12 @@
 +.simcity.com
 +.skate2.com
 +.sketchfab.com
++.skinswap.com
 +.skylanders.com
 +.sledgehammergames.com
 +.snk-corp.co.jp
 +.snk-corp.info
++.snkesports.com
 +.snkplaymore.info
 +.solidstate.com
 +.sonyentertainmentnetwork.com
@@ -626,6 +635,7 @@
 +.steamgames.com
 +.steaminventoryhelper.com
 +.steamos.cloud
++.steampeek.hu
 +.steampowered.com
 +.steampowered.com.8686c.com
 +.steamserver.net

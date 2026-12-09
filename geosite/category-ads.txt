@@ -71,7 +71,10 @@
 +.adnet.sohu.com
 +.adping.qq.com
 +.adpm.app.qq.com
++.ads-api-o.api.leiniao.com
++.ads-api-t.my7v.com
 +.ads-api.duolingo.com
++.ads-o.res.leiniao.com
 +.ads-pixiv.net
 +.ads-twitter.com
 +.ads-union.jd.com
@@ -321,6 +324,7 @@
 +.g1.tagtic.cn
 +.g3.letv.com
 +.gdt.qq.com
++.gdtimg.com
 +.gemini.yahoo.com
 +.gia.jd.com
 +.gmossp-sp.jp
@@ -394,6 +398,7 @@
 +.ipinyou.com.cn
 +.ironbeast.io
 +.isdspeed.qq.com
++.isms-o.api.my7v.com
 +.iwanad.baidu.com
 +.ja.gamersky.com
 +.ja1.gamersky.com
@@ -604,6 +609,7 @@
 +.tcss.qq.com
 +.tdsdk.cpatrk.net
 +.telecome.cn
++.tencentads.com
 +.testads.api.my7v.com
 +.theta.sogoucdn.com
 +.tjqonline.cn
@@ -782,6 +788,8 @@ mc.yango.com
 metrics.21-school.ru
 metrika.kontur.ru
 new-adv.ozon.ru
+o207216.ingest.sentry.io
+o207216.ingest.us.sentry.io
 o33249.ingest.sentry.io
 o33249.ingest.us.sentry.io
 o4504926511693824.ingest.sentry.io

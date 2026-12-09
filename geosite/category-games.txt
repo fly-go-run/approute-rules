@@ -1,7 +1,10 @@
 +.100classicbooks.com
++.123u.com
 +.17173.com
 +.17173cdn.com
 +.17roco.com
++.1y.com
++.1ycdn.com
 +.2k.com
 +.2kcoretech.online
 +.2kct.onl
@@ -52,6 +55,7 @@
 +.71acg.com
 +.71acg.net
 +.7k7k.com
++.7road.com
 +.9game.cn
 +.9xgame.com
 +.abdf002.com
@@ -64,6 +68,7 @@
 +.aki-game.com
 +.aki-game2.com
 +.aligames.com
++.amdgaming.com
 +.amiibo.com
 +.anthemgame.com
 +.anthemthegame.com
@@ -72,6 +77,8 @@
 +.appeeres.com
 +.arcaea.cn
 +.arcraiders.com
++.arknights.com
++.arknights.com.cn
 +.arma3.com
 +.armaplatform.com
 +.artstation.com
@@ -151,6 +158,7 @@
 +.championshipseriesleague.com
 +.changyou.com
 +.chillingo.com
++.chunithm.wahlap.com
 +.chunkbase.com
 +.clash.com
 +.clashmini.com
@@ -175,6 +183,7 @@
 +.cy.com
 +.cyberpunk.net
 +.cygames.co.jp
++.cygames.com
 +.cygames.jp
 +.daoc.net
 +.darkageofcamelot.com
@@ -260,6 +269,7 @@
 +.faceit-cdn.net
 +.faceit.com
 +.fanatical.com
++.fce.gg
 +.feihuo.com
 +.ffbuddy.com
 +.ficgs.com
@@ -313,7 +323,6 @@
 +.gclouddolphin.com
 +.gcloudsdk.com
 +.gcloudsvcs.com
-+.gdtimg.com
 +.genshinimpact.com
 +.ghostgames.com
 +.giratina.com
@@ -349,6 +358,7 @@
 +.heroesofthestorm.com
 +.heroesports.com
 +.herogame.com
++.hgto.cc
 +.highmoonstudios.com
 +.historyofdota.com
 +.historyofdota.net
@@ -359,16 +369,22 @@
 +.hoyo.link
 +.hoyolab.com
 +.hoyoverse.com
++.huanle.com
 +.humancoexperience.com
 +.humblebundle.com
 +.hutpromos.com
++.hycdn.cn
++.hycdn.com
++.hypergryph.cn
++.hypergryph.com
++.hypergryph.com.cn
++.hypergryph.net
 +.hyprsense.com
 +.i3839.com
 +.ihappystudio.cn
 +.ihappystudio.com
 +.ihykb.com
 +.img4399.com
-+.in.th
 +.industrialtoys.com
 +.infinityward.com
 +.instituteofwar.org
@@ -379,6 +395,7 @@
 +.joinsquad.com
 +.joyjoy.net
 +.juequling.com
++.juwan.com
 +.kgisystems.com
 +.king.com
 +.kirbysepicyarn.com
@@ -398,6 +415,7 @@
 +.konamisportsclub.jp
 +.konamistyle.jp
 +.kraftonde.com
++.ku25.com
 +.kurobbs.com
 +.kurogame.com
 +.kurogame.xyz
@@ -425,6 +443,10 @@
 +.legendofzelda.cn
 +.legendofzelda.com.cn
 +.leyuansu.com
++.lezi.com
++.limbuscompany.global
++.limbuscompanyapi.com
++.limbuscompanycdn.org
 +.lingxigames.com
 +.lol-europe.com
 +.lolclub.org
@@ -437,6 +459,7 @@
 +.lolusercontent.com
 +.longtugame.com
 +.lordofultima.com
++.lovengame.com
 +.loverslab.com
 +.lowiro.com
 +.lpl.com.cn
@@ -452,6 +475,7 @@
 +.mahjongcup.com
 +.mahjongcup.net
 +.mail4399.com
++.maimai.wahlap.com
 +.maindown4399.com
 +.makearmanotwar.com
 +.marioandluigidreamteam.com
@@ -590,6 +614,7 @@
 +.nintendowii.com
 +.noxygames.com
 +.nzsiteres.com
++.octavedge.com
 +.offworldindustries.com
 +.offworldindustries.net
 +.op.gg
@@ -654,6 +679,7 @@
 +.priconne-redive.jp
 +.prismlauncher.org
 +.projectapex.com
++.projectmoon.studio
 +.protondb.com
 +.proximabeta.com
 +.pubg.com
@@ -747,7 +773,9 @@
 +.rsg.sc
 +.rstatic.net
 +.ruinedking.com
++.ruyi.cn
 +.s.team
++.sanguosha.cn
 +.sanguosha.com
 +.sccreator.cn
 +.sccreators.cn
@@ -774,12 +802,16 @@
 +.simcity.com
 +.skate2.com
 +.sketchfab.com
++.skinswap.com
++.skland.com
++.skland.net
 +.skydweller.cn
 +.skylanders.com
 +.sl916.com
 +.sledgehammergames.com
 +.snk-corp.co.jp
 +.snk-corp.info
++.snkesports.com
 +.snkplaymore.info
 +.solidstate.com
 +.sonyentertainmentnetwork.com
@@ -826,6 +858,7 @@
 +.steamgames.com
 +.steaminventoryhelper.com
 +.steamos.cloud
++.steampeek.hu
 +.steampowered.com
 +.steampowered.com.8686c.com
 +.steamserver.net
@@ -877,6 +910,7 @@
 +.texasholdemcup.cn
 +.texasholdemcup.com
 +.texasholdemcup.net
++.tgk-wcaime.wahlap.com
 +.tgpro.top
 +.tgprocs.net
 +.thedreadwolfrises.com
@@ -932,6 +966,8 @@
 +.vrzwk.com
 +.vrzwk.net
 +.vrzwk.top
++.wahlap.net
++.wan.com
 +.wanmei.com
 +.wanwan4399.com
 +.wargaming.com
@@ -1024,6 +1060,7 @@
 +.ynoproject.net
 +.yo-star.com
 +.yogify.com
++.yokagames.com
 +.yokaverse.com
 +.yoshisnewisland.com
 +.yostar-pictures.co.jp
@@ -1047,6 +1084,8 @@
 +.zhuoyou.com
 +.zhuoyuegame.com
 +.zjshulong.com
++.zt-g.com
++.ztgame.com
 +.zx.com
 +.zynga.com
 +.zyngaplayersupport.com

@@ -473,6 +473,7 @@ geosite/category-browser-!cn.txt
 geosite/category-cas.txt
 geosite/category-cdn-!cn.txt
 geosite/category-cdn-cn.txt
+geosite/category-cn-expat.txt
 geosite/category-collaborate-cn.txt
 geosite/category-communication.txt
 geosite/category-companies.txt
@@ -874,6 +875,7 @@ geosite/google.txt
 geosite/googlefcm.txt
 geosite/goproxy.txt
 geosite/gracg.txt
+geosite/grafanalabs.txt
 geosite/grapheneos.txt
 geosite/gravatar.txt
 geosite/greatfire.txt
@@ -946,6 +948,7 @@ geosite/hupu.txt
 geosite/hupun.txt
 geosite/hurricaneelectric.txt
 geosite/huya.txt
+geosite/hypergryph.txt
 geosite/ibkr.txt
 geosite/ibm.txt
 geosite/icable.txt
@@ -1082,6 +1085,7 @@ geosite/lg.txt
 geosite/lianjia.txt
 geosite/liberapay.txt
 geosite/libgen.txt
+geosite/librewolf.txt
 geosite/liepin.txt
 geosite/lifewire.txt
 geosite/ligastavok.txt
@@ -1144,6 +1148,7 @@ geosite/meitu.txt
 geosite/meituan.txt
 geosite/meizu.txt
 geosite/messenger.txt
+geosite/meta-ai.txt
 geosite/meta.txt
 geosite/metabrainz.txt
 geosite/metacritic.txt
@@ -1341,6 +1346,7 @@ geosite/pptv.txt
 geosite/primevideo.txt
 geosite/private.txt
 geosite/progress.txt
+geosite/projectmoon.txt
 geosite/projectpoi.txt
 geosite/projectsekai.txt
 geosite/proquest.txt
@@ -1460,6 +1466,7 @@ geosite/skillshare.txt
 geosite/sky.txt
 geosite/skyeng.txt
 geosite/skyperfect.txt
+geosite/skyworth.txt
 geosite/slack.txt
 geosite/slideshare.txt
 geosite/sling.txt
@@ -1604,6 +1611,7 @@ geosite/torproject.txt
 geosite/trackernetwork.txt
 geosite/trae.txt
 geosite/translatewiki.txt
+geosite/transtelecom.txt
 geosite/trello.txt
 geosite/trustasia.txt
 geosite/trustwallet.txt
@@ -1691,6 +1699,7 @@ geosite/watchout.txt
 geosite/wbgames.txt
 geosite/weathercn.txt
 geosite/webex.txt
+geosite/webflow.txt
 geosite/webnovel.txt
 geosite/webtype.txt
 geosite/weiphone.txt
