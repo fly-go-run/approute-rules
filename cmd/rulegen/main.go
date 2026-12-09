@@ -38,12 +38,12 @@ const (
 // registries are the five regional internet registries. name is the registry field the
 // records start with; the extended files add an opaque id column and available / reserved
 // records, which the parser ignores.
-var registries = []struct{ name, label, url, file string }{
-	{"apnic", "APNIC", "https://ftp.apnic.net/stats/apnic/delegated-apnic-latest", "delegated-apnic-latest"},
-	{"arin", "ARIN", "https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest", "delegated-arin-extended-latest"},
-	{"ripencc", "RIPE NCC", "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest", "delegated-ripencc-extended-latest"},
-	{"lacnic", "LACNIC", "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest", "delegated-lacnic-extended-latest"},
-	{"afrinic", "AFRINIC", "https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest", "delegated-afrinic-extended-latest"},
+var registries = []struct{ name, label, url, fallback, file string }{
+	{"apnic", "APNIC", "https://ftp.apnic.net/stats/apnic/delegated-apnic-latest", "", "delegated-apnic-latest"},
+	{"arin", "ARIN", "https://ftp.arin.net/pub/stats/arin/delegated-arin-extended-latest", "https://ftp.apnic.net/stats/arin/delegated-arin-extended-latest", "delegated-arin-extended-latest"},
+	{"ripencc", "RIPE NCC", "https://ftp.ripe.net/pub/stats/ripencc/delegated-ripencc-extended-latest", "https://ftp.apnic.net/stats/ripe-ncc/delegated-ripencc-extended-latest", "delegated-ripencc-extended-latest"},
+	{"lacnic", "LACNIC", "https://ftp.lacnic.net/pub/stats/lacnic/delegated-lacnic-extended-latest", "https://ftp.apnic.net/stats/lacnic/delegated-lacnic-extended-latest", "delegated-lacnic-extended-latest"},
+	{"afrinic", "AFRINIC", "https://ftp.afrinic.net/pub/stats/afrinic/delegated-afrinic-extended-latest", "https://ftp.apnic.net/stats/afrinic/delegated-afrinic-extended-latest", "delegated-afrinic-extended-latest"},
 }
 
 func main() {
@@ -104,7 +104,13 @@ func runFetch(args []string) error {
 		}
 	}
 	for i, r := range registries {
-		if err := download(*regURL[i], filepath.Join(*work, r.file)); err != nil {
+		dest := filepath.Join(*work, r.file)
+		err := download(*regURL[i], dest)
+		if err != nil && r.fallback != "" && *regURL[i] == r.url {
+			fmt.Fprintf(os.Stderr, "%s primary fetch failed (%v), trying APNIC mirror...\n", r.label, err)
+			err = download(r.fallback, dest)
+		}
+		if err != nil {
 			return err
 		}
 	}
