@@ -236,9 +236,15 @@ func countLines(path string) (int, error) {
 }
 
 // Validate checks every file: non-empty, each line valid for its kind, and not fewer
-// than half of the previous published count, with the same rule for the number of files.
+// than half of the previous published count for all geoip sets and built-in geosite sets
+// (non-core upstream geosite lists legitimately shrink when subdomains are consolidated
+// into parent domains). The total file count must also stay at least half of the previous release.
 // All problems are returned together.
 func Validate(files []File, prev map[string]int) error {
+	builtInGeosite := map[string]bool{}
+	for _, n := range GeositeSets {
+		builtInGeosite["geosite/"+n+".txt"] = true
+	}
 	var errs []error
 	for _, f := range files {
 		if len(f.Lines) == 0 {
@@ -248,8 +254,11 @@ func Validate(files []File, prev map[string]int) error {
 		if err := checkLines(f); err != nil {
 			errs = append(errs, err)
 		}
-		if p, ok := prev[f.Path]; ok && len(f.Lines)*2 < p {
-			errs = append(errs, fmt.Errorf("%s: %d entries, previous release had %d (below half)", f.Path, len(f.Lines), p))
+		checkShrink := f.Kind == "ipcidr" || builtInGeosite[f.Path]
+		if checkShrink {
+			if p, ok := prev[f.Path]; ok && len(f.Lines)*2 < p {
+				errs = append(errs, fmt.Errorf("%s: %d entries, previous release had %d (below half)", f.Path, len(f.Lines), p))
+			}
 		}
 	}
 	if len(files)*2 < len(prev) {

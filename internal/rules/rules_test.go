@@ -72,16 +72,30 @@ func TestValidate(t *testing.T) {
 }
 
 func TestValidateBelowHalfOfPrevious(t *testing.T) {
-	files := []File{{Path: "geosite/a.txt", Kind: "domain", Lines: []string{"a.com", "b.com", "c.com"}}}
-	if err := Validate(files, map[string]int{"geosite/a.txt": 6}); err != nil {
+	// Built-in geosite sets and all geoip sets must not drop below half of the previous release.
+	builtIn := []File{{Path: "geosite/cn.txt", Kind: "domain", Lines: []string{"a.com", "b.com", "c.com"}}}
+	if err := Validate(builtIn, map[string]int{"geosite/cn.txt": 6}); err != nil {
 		t.Fatalf("exactly half is allowed: %v", err)
 	}
-	err := Validate(files, map[string]int{"geosite/a.txt": 7})
+	err := Validate(builtIn, map[string]int{"geosite/cn.txt": 7})
 	if err == nil || !strings.Contains(err.Error(), "below half") {
-		t.Fatalf("want below-half error, got %v", err)
+		t.Fatalf("want below-half error for built-in geosite, got %v", err)
 	}
-	if err := Validate(files, map[string]int{"geosite/other.txt": 100}); err != nil {
+	if err := Validate(builtIn, map[string]int{"geosite/other.txt": 100}); err != nil {
 		t.Fatalf("a file without a previous count is not compared: %v", err)
+	}
+
+	geoip := []File{{Path: "geoip/jp.txt", Kind: "ipcidr", Lines: []string{"1.0.0.0/24", "2.0.0.0/24"}}}
+	err = Validate(geoip, map[string]int{"geoip/jp.txt": 5})
+	if err == nil || !strings.Contains(err.Error(), "below half") {
+		t.Fatalf("want below-half error for geoip, got %v", err)
+	}
+
+	// Non-core upstream geosite lists (e.g. small university/brand lists consolidated to parent suffixes)
+	// may legitimately shrink below half as long as they stay non-empty and syntactically valid.
+	extra := []File{{Path: "geosite/eduhk.txt", Kind: "domain", Lines: []string{"+.eduhk.hk", "+.ied.edu.hk", "+.eduhk.edu.hk"}}}
+	if err := Validate(extra, map[string]int{"geosite/eduhk.txt": 8}); err != nil {
+		t.Fatalf("non-core geosite shrink should be allowed: %v", err)
 	}
 }
 

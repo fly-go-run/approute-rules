@@ -46,7 +46,7 @@ go run ./cmd/rulegen build -work work -out out -prev <上一次发布的目录>
 go vet ./... && go test ./...
 ```
 
-`build` 先在内存里编译并校验：每个文件非空、每行语法正确，给了 `-prev` 时每个文件的条目数、以及文件总数都不少于上一次的一半。任何一项不通过就以非零状态退出，不写任何文件。GitHub Actions（`.github/workflows/build.yml`）每天运行一次，也可手动触发，规则数据有变化才提交到 `release` 分支。
+`build` 先在内存里编译并校验：每个文件非空、每行语法正确，给了 `-prev` 时全部 `geoip`、内置默认用到的 15 个 `geosite` 条目数以及文件总数都不少于上一次的一半。任何一项不通过就以非零状态退出，不写任何文件。GitHub Actions（`.github/workflows/build.yml`）每天运行一次，也可手动触发，规则数据有变化才提交到 `release` 分支。
 
 ## 许可证
 
