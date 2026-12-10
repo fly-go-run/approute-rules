@@ -10,6 +10,8 @@
 +.aaid.umeng.com
 +.aaxads.com
 +.acjs.aliyun.com
++.ad-cdn.qingting.fm
++.ad-cdn.qtfm.cn
 +.ad-srv.net
 +.ad.12306.cn
 +.ad.api.3g.youku.com
@@ -24,7 +26,9 @@
 +.ad.mail.ru
 +.ad.mi.com
 +.ad.mobile.youku.com
++.ad.qingting.fm
 +.ad.qq.com
++.ad.qtfm.cn
 +.ad.qun.qq.com
 +.ad.sina.com.cn
 +.ad.tencentmusic.com
@@ -62,6 +66,8 @@
 +.adivery.com
 +.adivery.ir
 +.adkwai.com
++.adlaunch.qingting.fm
++.adlaunch.qtfm.cn
 +.admetrica.ru
 +.admob-cn.com
 +.admob.com

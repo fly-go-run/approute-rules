@@ -644,6 +644,7 @@
 +.qimao.com
 +.qingque.cn
 +.qingting.fm
++.qingtingfm.com
 +.qishui.cn
 +.qishui.com
 +.qishui.com.cn
