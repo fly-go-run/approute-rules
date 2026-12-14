@@ -25,6 +25,7 @@
 +.ahilesva.info
 +.alefbank.com
 +.alfa.me
++.alfabank.sale
 +.alfabank.st
 +.algoritmika.org
 +.amt-insurance.com
@@ -153,6 +154,8 @@
 +.eadaily.net
 +.eadaily.org
 +.eaptechka.online
++.edna.id
++.edna.io
 +.edu22.info
 +.eligens.cl
 +.eligens.com.br
@@ -357,6 +360,7 @@
 +.koshelek.app
 +.ktalk.host
 +.ktech.team
++.kvantora.ai
 +.lenta.com
 +.lenta.tech
 +.lexgarant.com
@@ -666,10 +670,12 @@
 +.tinkoff.ai
 +.tinkoffmobile.com
 +.tips.tips
++.tiwi.pro
 +.tochka-tech.com
 +.tochka.com
 +.tok.media
 +.tokenator.top
++.tomyo.app
 +.trbcdn.net
 +.turbopages.org
 +.tvoyodbo.online
@@ -893,4 +899,3 @@
 +.zvuk.com
 kp-config-smart-tv.akamaized.net
 kp-configs-smart-tv.s3.eu-central-1.amazonaws.com
-mvideo.edna.io
