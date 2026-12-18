@@ -9,3 +9,4 @@
 +.music.apple.com
 +.musickit.net
 +.wwwapplemusic.com
+amp-api-edge.media.apple.com
