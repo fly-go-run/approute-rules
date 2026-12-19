@@ -874,6 +874,7 @@ geosite/google-trust-services.txt
 geosite/google.txt
 geosite/googlefcm.txt
 geosite/goproxy.txt
+geosite/goqsystem.txt
 geosite/gracg.txt
 geosite/grafanalabs.txt
 geosite/grapheneos.txt
