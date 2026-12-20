@@ -1190,6 +1190,7 @@ geosite/motorola.txt
 geosite/movefree.txt
 geosite/moxing.txt
 geosite/mozilla.txt
+geosite/mrbeast.txt
 geosite/msi.txt
 geosite/msn.txt
 geosite/mts-ru.txt

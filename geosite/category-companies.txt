@@ -1213,6 +1213,8 @@
 +.baterias-hp.com
 +.bazel.build
 +.bdn.dev
++.beastgames.com
++.beastphilanthropy.org
 +.beatbd.com
 +.beatbydre2013.com
 +.beatbydreheadphonesonsale.com
@@ -2970,6 +2972,7 @@
 +.feacbooke.com
 +.feacebook.com
 +.feanonlinear.com
++.feastables.com
 +.featurecam.com
 +.fecbbok.com
 +.fecbooc.com
@@ -4718,6 +4721,7 @@
 +.lrfdsoftware.com
 +.ls-apple.com.akadns.net
 +.luckysrv.de
++.lunchly.com
 +.lunchwithpype.com
 +.lvcampaign.com
 +.lync.cn
@@ -5202,6 +5206,9 @@
 +.mpnevolution.com
 +.mr-apple.com.tw
 +.mradx.net
++.mrbeast.store
++.mrbeastburger.com
++.mrbeastjobs.com
 +.mrgcdn.ru
 +.ms-studiosmedia.com
 +.ms365surfaceoffer.com
@@ -6423,6 +6430,7 @@
 +.theintelstore.com
 +.theinventionworks.com
 +.theinventionworks.net
++.themostdangerousgames.com
 +.thequestion.ru
 +.thinkboxsoftware.com
 +.thinkdifferent.us

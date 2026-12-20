@@ -3393,6 +3393,7 @@
 +.hitevision-solutions.com
 +.hitv.com
 +.hiu58.cn
++.hivoice.cn
 +.hiyd.com
 +.hjapi.com
 +.hjfile.cn
@@ -6179,6 +6180,7 @@
 +.stdaily.com
 +.steam302.xyz
 +.steampp.net
++.stepfun.com
 +.stkfanli.com
 +.sto-express.cn
 +.sto-express.com
@@ -6834,6 +6836,7 @@
 +.unisdigital.com
 +.unisemicon.com
 +.unisoc.com
++.unisound.com
 +.unispc.com
 +.uniswdc.com
 +.unity.cn
@@ -7841,6 +7844,7 @@
 +.yunxinfw.com
 +.yunxiu.com
 +.yunzhijia.com
++.yunzhisheng.cn
 +.yunzhuxue.com
 +.yupao.com
 +.yupaowang.com
