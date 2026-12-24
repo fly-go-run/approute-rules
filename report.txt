@@ -1,16 +1,16 @@
 approute-rules build report
 
 upstream
-  v2fly/domain-list-community  commit e94a158378ed32c15e3870bdee757fbfb4f4a62b
-  APNIC delegated file  serial 20261223  end date 20261222
-  ARIN delegated file  serial 1797948020981  end date 20261222
-  RIPE NCC delegated file  serial 1797980399  end date 20261222
-  LACNIC delegated file  serial 20261223  end date 20261222
-  AFRINIC delegated file  serial 20261223  end date 20261223
-  Google goog.json  2026-12-23T00:03:20.668763
-  Google cloud.json  2026-12-23T00:03:20.668763
+  v2fly/domain-list-community  commit 2bf8665122405d576138a21d3c7d98858850b3ef
+  APNIC delegated file  serial 20261224  end date 20261223
+  ARIN delegated file  serial 1798034422962  end date 20261223
+  RIPE NCC delegated file  serial 1798066799  end date 20261223
+  LACNIC delegated file  serial 20261224  end date 20261223
+  AFRINIC delegated file  serial 20261224  end date 20261224
+  Google goog.json  2026-12-24T00:17:41.056045
+  Google cloud.json  2026-12-24T00:17:41.056045
   Telegram cidr.txt  14 lines
-  felixonmars/dnsmasq-china-list  commit unknown  107673 domains, 0 malformed lines skipped (geosite/cn only)
+  felixonmars/dnsmasq-china-list  commit c931d4bc2e986e48a9dba125cbd14ebb8cd77473  107673 domains, 0 malformed lines skipped (geosite/cn only)
 
 sets
   1805 files: 1563 geosite, 242 geoip (all five regional registries); 0 lists skipped
@@ -318,7 +318,7 @@ sets
   geosite/category-porn.txt               6518      6518         0       140
   geosite/category-proxy-tunnels.txt        16        16         0         0
   geosite/category-pt.txt                  126       126         0         0
-  geosite/category-public-tracker.txt       262       262         0         0
+  geosite/category-public-tracker.txt       269       262         0         0
   geosite/category-remote-control.txt         8         8         0         0
   geosite/category-retail-ru.txt            79        79         0         0
   geosite/category-ru.txt                  906       906         0         0
@@ -395,7 +395,7 @@ sets
   geosite/cloudns.txt                        2         2         0         0
   geosite/clubhouse.txt                      3         3         0         0
   geosite/cmb.txt                           22        22         0         0
-  geosite/cn.txt                        108144    108191         0         3
+  geosite/cn.txt                        108144    108144         0         3
   geosite/cnb.txt                            2         2         0         0
   geosite/cnbc.txt                           3         3         0         0
   geosite/cnbeta.txt                         3         3         0         0
@@ -1580,24 +1580,24 @@ sets
   geosite/zuoyebang.txt                      4         4         0         0
   geosite/zynga.txt                          3         3         0         0
   geoip/ad.txt                              30        30         -         -
-  geoip/ae.txt                            1835      1833         -         -
+  geoip/ae.txt                            1835      1835         -         -
   geoip/af.txt                             162       162         -         -
   geoip/ag.txt                              56        56         -         -
   geoip/ai.txt                              12        12         -         -
   geoip/al.txt                             339       339         -         -
-  geoip/am.txt                             261       261         -         -
+  geoip/am.txt                             259       261         -         -
   geoip/ao.txt                             196       196         -         -
   geoip/aq.txt                               4         4         -         -
-  geoip/ar.txt                            2768      2768         -         -
+  geoip/ar.txt                            2769      2768         -         -
   geoip/as.txt                               4         4         -         -
-  geoip/at.txt                            2523      2522         -         -
-  geoip/au.txt                            7346      7347         -         -
+  geoip/at.txt                            2523      2523         -         -
+  geoip/au.txt                            7345      7346         -         -
   geoip/aw.txt                              15        15         -         -
   geoip/ax.txt                               5         5         -         -
   geoip/az.txt                             263       263         -         -
-  geoip/ba.txt                             200       199         -         -
+  geoip/ba.txt                             200       200         -         -
   geoip/bb.txt                              34        34         -         -
-  geoip/bd.txt                            3882      3879         -         -
+  geoip/bd.txt                            3881      3882         -         -
   geoip/be.txt                            1262      1262         -         -
   geoip/bf.txt                              79        79         -         -
   geoip/bg.txt                            1615      1615         -         -
@@ -1609,50 +1609,50 @@ sets
   geoip/bn.txt                              46        46         -         -
   geoip/bo.txt                             161       161         -         -
   geoip/bq.txt                              19        19         -         -
-  geoip/br.txt                           14212     14215         -         -
+  geoip/br.txt                           14215     14212         -         -
   geoip/bs.txt                              33        33         -         -
   geoip/bt.txt                              76        76         -         -
   geoip/bw.txt                              79        79         -         -
   geoip/by.txt                             139       139         -         -
   geoip/bz.txt                              88        88         -         -
-  geoip/ca.txt                            7603      7604         -         -
+  geoip/ca.txt                            7607      7603         -         -
   geoip/cd.txt                             105       105         -         -
   geoip/cf.txt                               6         6         -         -
   geoip/cg.txt                              31        31         -         -
-  geoip/ch.txt                            3575      3575         -         -
+  geoip/ch.txt                            3574      3575         -         -
   geoip/ci.txt                             257       257         -         -
   geoip/ck.txt                               4         4         -         -
   geoip/cl.txt                             975       975         -         -
   geoip/cm.txt                              81        81         -         -
   geoip/cn.txt                            7550      7550         -         -
-  geoip/co.txt                            1291      1291         -         -
+  geoip/co.txt                            1292      1291         -         -
   geoip/cr.txt                             279       279         -         -
   geoip/cu.txt                              23        23         -         -
   geoip/cv.txt                              29        29         -         -
   geoip/cw.txt                              65        65         -         -
   geoip/cy.txt                             904       904         -         -
-  geoip/cz.txt                            2264      2262         -         -
-  geoip/de.txt                           11883     11882         -         -
+  geoip/cz.txt                            2264      2264         -         -
+  geoip/de.txt                           11885     11883         -         -
   geoip/dj.txt                              11        11         -         -
   geoip/dk.txt                            1708      1708         -         -
   geoip/dm.txt                              19        19         -         -
   geoip/do.txt                             373       373         -         -
   geoip/dz.txt                              45        45         -         -
   geoip/ec.txt                             602       602         -         -
-  geoip/ee.txt                             648       648         -         -
+  geoip/ee.txt                             646       648         -         -
   geoip/eg.txt                             201       201         -         -
   geoip/er.txt                               1         1         -         -
-  geoip/es.txt                            4330      4330         -         -
+  geoip/es.txt                            4329      4330         -         -
   geoip/et.txt                              24        24         -         -
   geoip/eu.txt                               8         8         -         -
-  geoip/fi.txt                            1300      1301         -         -
+  geoip/fi.txt                            1300      1300         -         -
   geoip/fj.txt                              57        57         -         -
   geoip/fk.txt                               7         7         -         -
   geoip/fm.txt                               7         7         -         -
   geoip/fo.txt                              18        18         -         -
   geoip/fr.txt                            5598      5598         -         -
   geoip/ga.txt                              33        33         -         -
-  geoip/gb.txt                           10308     10308         -         -
+  geoip/gb.txt                           10307     10308         -         -
   geoip/gd.txt                              25        25         -         -
   geoip/ge.txt                             396       396         -         -
   geoip/gf.txt                              12        12         -         -
@@ -1672,20 +1672,20 @@ sets
   geoip/gy.txt                              21        21         -         -
   geoip/hk.txt                            4013      4013         -         -
   geoip/hn.txt                             304       304         -         -
-  geoip/hr.txt                             346       347         -         -
+  geoip/hr.txt                             346       346         -         -
   geoip/ht.txt                              31        31         -         -
   geoip/hu.txt                             829       829         -         -
-  geoip/id.txt                            7785      7784         -         -
+  geoip/id.txt                            7787      7785         -         -
   geoip/ie.txt                             938       938         -         -
   geoip/il.txt                             943       943         -         -
   geoip/im.txt                              92        92         -         -
-  geoip/in.txt                           10165     10165         -         -
+  geoip/in.txt                           10167     10165         -         -
   geoip/io.txt                               3         3         -         -
   geoip/iq.txt                             409       409         -         -
-  geoip/ir.txt                            2330      2330         -         -
+  geoip/ir.txt                            2329      2330         -         -
   geoip/is.txt                             244       244         -         -
-  geoip/it.txt                            4460      4459         -         -
-  geoip/je.txt                              59        58         -         -
+  geoip/it.txt                            4459      4460         -         -
+  geoip/je.txt                              59        59         -         -
   geoip/jm.txt                              64        64         -         -
   geoip/jo.txt                             168       168         -         -
   geoip/jp.txt                            3876      3876         -         -
@@ -1697,9 +1697,9 @@ sets
   geoip/kn.txt                              28        28         -         -
   geoip/kp.txt                               1         1         -         -
   geoip/kr.txt                            1146      1146         -         -
-  geoip/kw.txt                             169       169         -         -
-  geoip/ky.txt                              42        42         -         -
-  geoip/kz.txt                             718       717         -         -
+  geoip/kw.txt                             168       169         -         -
+  geoip/ky.txt                              43        42         -         -
+  geoip/kz.txt                             719       718         -         -
   geoip/la.txt                              90        90         -         -
   geoip/lb.txt                             340       340         -         -
   geoip/lc.txt                              25        25         -         -
@@ -1710,17 +1710,17 @@ sets
   geoip/lt.txt                            1331      1331         -         -
   geoip/lu.txt                             648       648         -         -
   geoip/lv.txt                             527       527         -         -
-  geoip/ly.txt                              92        92         -         -
+  geoip/ly.txt                              94        92         -         -
   geoip/ma.txt                             106       106         -         -
   geoip/mc.txt                              34        34         -         -
   geoip/md.txt                             544       544         -         -
-  geoip/me.txt                              60        60         -         -
+  geoip/me.txt                              59        60         -         -
   geoip/mf.txt                              11        11         -         -
   geoip/mg.txt                              35        35         -         -
   geoip/mh.txt                              12        12         -         -
   geoip/mk.txt                             151       151         -         -
   geoip/ml.txt                              37        37         -         -
-  geoip/mm.txt                             371       371         -         -
+  geoip/mm.txt                             372       371         -         -
   geoip/mn.txt                             190       190         -         -
   geoip/mo.txt                              42        42         -         -
   geoip/mp.txt                               8         8         -         -
@@ -1740,38 +1740,38 @@ sets
   geoip/nf.txt                               3         3         -         -
   geoip/ng.txt                             538       538         -         -
   geoip/ni.txt                              73        73         -         -
-  geoip/nl.txt                            7746      7747         -         -
-  geoip/no.txt                            1731      1731         -         -
-  geoip/np.txt                             443       442         -         -
+  geoip/nl.txt                            7745      7746         -         -
+  geoip/no.txt                            1732      1731         -         -
+  geoip/np.txt                             445       443         -         -
   geoip/nr.txt                               9         9         -         -
   geoip/nu.txt                               4         4         -         -
   geoip/nz.txt                            1696      1696         -         -
   geoip/om.txt                             102       102         -         -
   geoip/pa.txt                             243       243         -         -
-  geoip/pe.txt                             464       464         -         -
+  geoip/pe.txt                             467       464         -         -
   geoip/pf.txt                              26        26         -         -
   geoip/pg.txt                              91        91         -         -
-  geoip/ph.txt                            1234      1233         -         -
-  geoip/pk.txt                            1145      1143         -         -
-  geoip/pl.txt                            4951      4951         -         -
+  geoip/ph.txt                            1237      1234         -         -
+  geoip/pk.txt                            1145      1145         -         -
+  geoip/pl.txt                            4950      4951         -         -
   geoip/pm.txt                               3         3         -         -
   geoip/pr.txt                             362       362         -         -
   geoip/private.txt                         18        18         -         -
   geoip/ps.txt                             290       290         -         -
-  geoip/pt.txt                             526       525         -         -
+  geoip/pt.txt                             526       526         -         -
   geoip/pw.txt                               7         7         -         -
   geoip/py.txt                             251       251         -         -
   geoip/qa.txt                              72        72         -         -
   geoip/re.txt                              30        30         -         -
   geoip/ro.txt                            2735      2735         -         -
   geoip/rs.txt                             479       479         -         -
-  geoip/ru.txt                           10868     10866         -         -
+  geoip/ru.txt                           10869     10868         -         -
   geoip/rw.txt                              53        53         -         -
   geoip/sa.txt                             718       718         -         -
   geoip/sb.txt                              20        20         -         -
-  geoip/sc.txt                            1536      1536         -         -
+  geoip/sc.txt                            1538      1536         -         -
   geoip/sd.txt                              44        44         -         -
-  geoip/se.txt                            2928      2927         -         -
+  geoip/se.txt                            2929      2928         -         -
   geoip/sg.txt                            2253      2253         -         -
   geoip/si.txt                             687       687         -         -
   geoip/sk.txt                             557       557         -         -
@@ -1797,22 +1797,22 @@ sets
   geoip/tm.txt                              14        14         -         -
   geoip/tn.txt                              56        56         -         -
   geoip/to.txt                              16        16         -         -
-  geoip/tr.txt                            2308      2307         -         -
+  geoip/tr.txt                            2308      2308         -         -
   geoip/tt.txt                              69        69         -         -
   geoip/tv.txt                               3         3         -         -
-  geoip/tw.txt                            1058      1058         -         -
+  geoip/tw.txt                            1057      1058         -         -
   geoip/tz.txt                             279       279         -         -
-  geoip/ua.txt                            3290      3286         -         -
-  geoip/ug.txt                             148       148         -         -
-  geoip/us.txt                           41124     41109         -         -
+  geoip/ua.txt                            3291      3290         -         -
+  geoip/ug.txt                             150       148         -         -
+  geoip/us.txt                           41135     41124         -         -
   geoip/uy.txt                             100       100         -         -
-  geoip/uz.txt                             233       233         -         -
+  geoip/uz.txt                             234       233         -         -
   geoip/va.txt                               7         7         -         -
   geoip/vc.txt                              15        15         -         -
   geoip/ve.txt                             468       468         -         -
   geoip/vg.txt                             250       250         -         -
   geoip/vi.txt                              30        30         -         -
-  geoip/vn.txt                            2236      2235         -         -
+  geoip/vn.txt                            2236      2236         -         -
   geoip/vu.txt                              34        34         -         -
   geoip/wf.txt                               4         4         -         -
   geoip/ws.txt                              24        24         -         -
