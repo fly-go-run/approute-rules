@@ -3,6 +3,7 @@
 +.beeline.tv
 +.cdnvideo.ru
 +.cdnvideohub.com
++.delta-dubbing.online
 +.ivi.ru
 +.ivi.tv
 +.ivicdn.tv

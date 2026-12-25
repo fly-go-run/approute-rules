@@ -19,6 +19,7 @@
 +.adwords-community.com
 +.adwords.com
 +.adwordsexpress.com
++.ai.dev
 +.ai.studio
 +.android
 +.android.com
