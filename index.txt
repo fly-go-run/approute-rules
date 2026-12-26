@@ -470,6 +470,7 @@ geosite/category-betting-ru.txt
 geosite/category-blog-cn.txt
 geosite/category-bourse-ir.txt
 geosite/category-browser-!cn.txt
+geosite/category-captcha.txt
 geosite/category-cas.txt
 geosite/category-cdn-!cn.txt
 geosite/category-cdn-cn.txt
