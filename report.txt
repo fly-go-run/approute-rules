@@ -1,14 +1,14 @@
 approute-rules build report
 
 upstream
-  v2fly/domain-list-community  commit 2c22408bf551d648cad456c14499ca7a508e8952
-  APNIC delegated file  serial 20261226  end date 20261224
-  ARIN delegated file  serial 1798207221690  end date 20261225
-  RIPE NCC delegated file  serial 1798239599  end date 20261225
-  LACNIC delegated file  serial 20261226  end date 20261223
-  AFRINIC delegated file  serial 20261225  end date 20261225
-  Google goog.json  2026-12-26T00:04:00.362107
-  Google cloud.json  2026-12-26T00:04:00.362107
+  v2fly/domain-list-community  commit a7c1bf078fcf19d9853a74b913b1be8acbf2b9e6
+  APNIC delegated file  serial 20261228  end date 20261226
+  ARIN delegated file  serial 1798380021465  end date 20261227
+  RIPE NCC delegated file  serial 1798412399  end date 20261227
+  LACNIC delegated file  serial 20261228  end date 20261223
+  AFRINIC delegated file  serial 20261227  end date 20261227
+  Google goog.json  2026-12-28T00:06:30.941286
+  Google cloud.json  2026-12-28T00:06:30.941286
   Telegram cidr.txt  14 lines
   felixonmars/dnsmasq-china-list  commit cec9ce1eb38bc8feced1282cf494a82e4e8b1e5f  107611 domains, 0 malformed lines skipped (geosite/cn only)
 
@@ -77,7 +77,7 @@ sets
   geosite/aliyun.txt                        82        82         0         0
   geosite/aliyun-drive.txt                   5         5         0         0
   geosite/aljazeera.txt                      7         7         0         0
-  geosite/alphabet.txt                     862       862         0         2
+  geosite/alphabet.txt                     876       862         0         2
   geosite/amap.txt                          11        11         0         0
   geosite/amazon.txt                       235       235         0         3
   geosite/amazontrust.txt                    3         3         0         0
@@ -229,8 +229,8 @@ sets
   geosite/category-ads-all.txt             910       910         0         1
   geosite/category-ads-and-telemetry.txt       899       899         0         1
   geosite/category-ads-ir.txt                7         7         0         0
-  geosite/category-ai-!cn.txt              253       253         0         1
-  geosite/category-ai-chat-!cn.txt         253       253         0         1
+  geosite/category-ai-!cn.txt              255       253         0         1
+  geosite/category-ai-chat-!cn.txt         255       253         0         1
   geosite/category-ai-cn.txt               140       140         0         0
   geosite/category-ai-ru.txt                14        14         0         0
   geosite/category-android-app-download.txt        11        11         0         0
@@ -246,14 +246,14 @@ sets
   geosite/category-blog-cn.txt              25        25         0         0
   geosite/category-bourse-ir.txt            48        48         0         0
   geosite/category-browser-!cn.txt          37        37         0         0
-  geosite/category-captcha.txt              55         -         0         0
+  geosite/category-captcha.txt              55        55         0         0
   geosite/category-cas.txt                 251       251         0         0
   geosite/category-cdn-!cn.txt             197       197         0         0
   geosite/category-cdn-cn.txt               99        99         0         0
   geosite/category-cn-expat.txt            383       383         0         0
   geosite/category-collaborate-cn.txt        26        26         0         0
   geosite/category-communication.txt       160       160         0         0
-  geosite/category-companies.txt          7573      7573         0         6
+  geosite/category-companies.txt          7587      7573         0         6
   geosite/category-consent-management.txt        14        14         0         0
   geosite/category-container.txt             9         9         0         1
   geosite/category-cryptocurrency.txt       248       248         0         0
@@ -266,12 +266,12 @@ sets
   geosite/category-ecommerce-ru.txt        167       167         0         0
   geosite/category-education-cn.txt        211       211         0         0
   geosite/category-education-ir.txt         10        10         0         0
-  geosite/category-education-ru.txt         21        21         0         0
+  geosite/category-education-ru.txt         22        21         0         0
   geosite/category-electronic-cn.txt        97        97         0         0
   geosite/category-emby.txt                 83        83         0         0
   geosite/category-enhance-gaming.txt        18        18         0         0
   geosite/category-enterprise-query-platform-cn.txt        13        13         0         0
-  geosite/category-entertainment.txt      2120      2120         0        10
+  geosite/category-entertainment.txt      2135      2120         0        10
   geosite/category-entertainment-cn.txt       889       889         0         1
   geosite/category-entertainment-ru.txt        37        37         0         0
   geosite/category-finance.txt            1272      1272         0         0
@@ -611,11 +611,11 @@ sets
   geosite/gannett.txt                        5         5         0         0
   geosite/garena.txt                        16        16         0         0
   geosite/gateio.txt                         8         8         0         0
-  geosite/geetest.txt                        4         2         0         0
+  geosite/geetest.txt                        4         4         0         0
   geosite/gemfury.txt                        6         6         0         0
   geosite/genotek-ru.txt                     9         9         0         0
-  geosite/geolocation-!cn.txt            24303     24303         0       157
-  geosite/geolocation-cn.txt              8148      8146         0         3
+  geosite/geolocation-!cn.txt            24317     24303         0       157
+  geosite/geolocation-cn.txt              8148      8148         0         3
   geosite/gettyimages.txt                   25        25         0         0
   geosite/getui.txt                          7         7         0         0
   geosite/gfycat.txt                         1         1         0         0
@@ -641,9 +641,9 @@ sets
   geosite/gog.txt                            7         7         0         0
   geosite/golang.txt                         8         8         0         0
   geosite/goodreads.txt                      2         2         0         0
-  geosite/google.txt                       852       852         0         2
-  geosite/google-deepmind.txt               61        61         0         0
-  geosite/google-gemini.txt                 61        61         0         0
+  geosite/google.txt                       866       852         0         2
+  geosite/google-deepmind.txt               63        61         0         0
+  geosite/google-gemini.txt                 63        61         0         0
   geosite/google-play.txt                    7         7         0         2
   geosite/google-registry.txt               13        13         0         0
   geosite/google-registry-tld.txt           20        20         0         0
@@ -1547,7 +1547,7 @@ sets
   geosite/youmind.txt                        3         3         0         0
   geosite/youporn.txt                        8         8         0         0
   geosite/youquan.txt                       10        10         0         0
-  geosite/youtube.txt                      178       178         0         0
+  geosite/youtube.txt                      193       178         0         0
   geosite/youzan.txt                         7         7         0         0
   geosite/yto-express.txt                   43        43         0         0
   geosite/yuanbei.txt                        5         5         0         0
@@ -1616,7 +1616,7 @@ sets
   geoip/bw.txt                              79        79         -         -
   geoip/by.txt                             139       139         -         -
   geoip/bz.txt                              88        88         -         -
-  geoip/ca.txt                            7608      7607         -         -
+  geoip/ca.txt                            7608      7608         -         -
   geoip/cd.txt                             105       105         -         -
   geoip/cf.txt                               6         6         -         -
   geoip/cg.txt                              31        31         -         -
@@ -1753,7 +1753,7 @@ sets
   geoip/pf.txt                              26        26         -         -
   geoip/pg.txt                              91        91         -         -
   geoip/ph.txt                            1237      1237         -         -
-  geoip/pk.txt                            1144      1144         -         -
+  geoip/pk.txt                            1145      1144         -         -
   geoip/pl.txt                            4951      4951         -         -
   geoip/pm.txt                               3         3         -         -
   geoip/pr.txt                             362       362         -         -
