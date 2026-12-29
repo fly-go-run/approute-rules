@@ -1141,6 +1141,7 @@ geosite/mcdonalds.txt
 geosite/mdn.txt
 geosite/meadjohnson.txt
 geosite/mediachinesegroup.txt
+geosite/mediascope-ru.txt
 geosite/medium.txt
 geosite/meduza.txt
 geosite/mega.txt
@@ -1404,6 +1405,7 @@ geosite/reuters.txt
 geosite/rferl.txt
 geosite/riot.txt
 geosite/roblox.txt
+geosite/roborock.txt
 geosite/rockstar.txt
 geosite/roku.txt
 geosite/rossiyasegodnya.txt
@@ -1532,6 +1534,7 @@ geosite/subscene.txt
 geosite/suishouji.txt
 geosite/sumkoo.txt
 geosite/suning.txt
+geosite/suno.txt
 geosite/supercell.txt
 geosite/supersonic.txt
 geosite/surflite.txt
@@ -1655,6 +1658,7 @@ geosite/uoliv.txt
 geosite/upai.txt
 geosite/usersdrive.txt
 geosite/uu-chat.txt
+geosite/v2ex.txt
 geosite/v2ray.txt
 geosite/v8.txt
 geosite/vancl.txt
@@ -1757,6 +1761,7 @@ geosite/xueersi.txt
 geosite/xueqiu.txt
 geosite/xunlei.txt
 geosite/xvideos.txt
+geosite/yadro.txt
 geosite/yahoo.txt
 geosite/yandex.txt
 geosite/ycombinator.txt

@@ -98,6 +98,12 @@
 +.aligames.com
 +.aliwx.com.cn
 +.aliwx.net
++.allsaints.group
++.allsaints.site
++.allsaints.tv
++.allsaintsapp.cn
++.allsaintsm.com
++.allsaintsmusic.com
 +.amemv.cn
 +.amemv.com
 +.amemv.net
@@ -111,6 +117,11 @@
 +.arcaea.cn
 +.arknights.com
 +.arknights.com.cn
++.asofme.cn
++.asofme.com
++.asofone.cn
++.asofone.com
++.asofone.xyz
 +.astral-vector.com
 +.atianqi.com
 +.awemeughun.com

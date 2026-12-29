@@ -1,4 +1,5 @@
 +.91.com
++.aipage.cn
 +.aipage.com
 +.antpcdn.com
 +.apollo.auto
@@ -15,6 +16,7 @@
 +.baiducontent.com
 +.baidupcs.com
 +.baidustatic.com
++.baiduyijian.com
 +.baiduyuncdn.cn
 +.baiduyuncdn.com
 +.baiduyuncdn.net
@@ -24,6 +26,7 @@
 +.bce-cdn.com
 +.bce-cdn.net
 +.bcebos.com
++.bcehost.com
 +.bcelive.com
 +.bdcloudapi.com
 +.bdimg.com
@@ -37,6 +40,7 @@
 +.bdydns.net
 +.chuanke.com
 +.combofin.com
++.cysuo.com
 +.dlnel.com
 +.dlnel.org
 +.duapp.com

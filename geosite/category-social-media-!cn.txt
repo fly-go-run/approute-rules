@@ -9,6 +9,7 @@
 +.acheterfollowersinstagram.com
 +.ads-twitter.com
 +.advancediddetection.com
++.alive.bar
 +.apiok.ru
 +.askfacebook.net
 +.askfacebook.org
@@ -553,6 +554,7 @@
 +.twvid.com
 +.userapi.com
 +.userapi.ru
++.utopia.cool
 +.viewpointsfromfacebook.com
 +.vine.co
 +.vk-analytics.ru
@@ -605,3 +607,4 @@ e122475.dscg.akamaiedge.net
 fbcdn-a.akamaihd.net
 licdn.cn.cdn20.com
 linkedin.sc.omtrdc.net
+o30969.ingest.us.sentry.io

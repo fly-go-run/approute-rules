@@ -224,6 +224,7 @@
 +.tencentcloudapi.com
 +.tencentcloudclub.com
 +.tencentcloudcr.com
++.tencentcloudmaas.com
 +.tencentcloudmarket.com
 +.tencentcloudns.com
 +.tencentcloudsec.com
@@ -242,6 +243,7 @@
 +.tencentelasticsearch.com
 +.tencentid.com
 +.tencentidentity.com
++.tencentmaas.com
 +.tencentproxy.com
 +.tencentrio.com
 +.tencenttid.com

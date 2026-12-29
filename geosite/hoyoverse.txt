@@ -5,4 +5,5 @@
 +.hoyolab.com
 +.hoyoverse.com
 +.n0vadesktop.com
++.starrails.com
 +.zenlesszonezero.com
