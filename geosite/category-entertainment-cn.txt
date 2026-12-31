@@ -427,6 +427,7 @@
 +.huya.com
 +.hycdn.cn
 +.hycdn.com
++.hyhudong.com
 +.hypercachenode.com
 +.hypergryph.cn
 +.hypergryph.com
@@ -574,6 +575,7 @@
 +.manben.com
 +.manbenapi.com
 +.manhuaren.com
++.manjuu.com
 +.manmankan.com
 +.maoer.com
 +.maoercdn.com
@@ -874,6 +876,7 @@
 +.yystatic.com
 +.yystv.cn
 +.yzyxgame.com
++.zaimanhua.com
 +.zcjbgame.com
 +.zhanqi.tv
 +.zhibo8.cc

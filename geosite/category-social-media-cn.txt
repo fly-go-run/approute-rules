@@ -15,6 +15,7 @@
 +.gracg.com
 +.hammi.cn
 +.hoopchina.com.cn
++.hstong.com
 +.hupu.com
 +.hupucdn.com
 +.immomo.com

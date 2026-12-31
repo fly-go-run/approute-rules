@@ -14338,6 +14338,7 @@
 +.bigdatasafe.org
 +.bigdatastudy.net
 +.bigdatawuhan.com
++.bigdataxy.com
 +.bigddg.com
 +.bige0.com
 +.bigecko.com
@@ -17430,6 +17431,7 @@
 +.cat898.com
 +.catalike.com
 +.catalyst-loading.com
++.catarc.tech
 +.catcat321.com
 +.catchingdoll.com
 +.catchyrime.com
@@ -31442,6 +31444,7 @@
 +.ezhu.com
 +.ezhun.com
 +.ezhupei.com
++.ezijing.com
 +.eziot.com
 +.ezjhw.com
 +.ezlippi.com
@@ -47897,6 +47900,7 @@
 +.iflyink.com
 +.iflyiot.com
 +.iflynote.com
++.iflypix.com
 +.iflyread.com
 +.iflyrec.com
 +.iflyresearch.com
@@ -54981,6 +54985,7 @@
 +.kdclub.net
 +.kdcnu.com
 +.kdf.ink
++.kdfpy.com
 +.kdgalaxy.com
 +.kdgcsoft.com
 +.kdhaf.com
@@ -55423,6 +55428,8 @@
 +.kingdee.com
 +.kingdee.com.tw
 +.kingdee.org
++.kingdeect.com
++.kingdeepay.com
 +.kingdeestar.com
 +.kingdeeyun.com
 +.kingdelgc.com
@@ -63003,6 +63010,7 @@
 +.mingjiudu.com
 +.mingjuyoupin.com
 +.minglian.com
++.mingluji.com
 +.minglunlaw.com
 +.minglv.cc
 +.minglv.com
@@ -81127,6 +81135,7 @@
 +.spsicloudport.com
 +.spsisctgroup.com
 +.spsisncl.com
++.spsspro.com
 +.spst1.com
 +.spst2.com
 +.spsy.org
@@ -94863,6 +94872,7 @@
 +.xfannix.com
 +.xfaqwlw.com
 +.xfb315.com
++.xfb365.com
 +.xfbst.com
 +.xfcjn.com
 +.xfcn.com
@@ -97922,6 +97932,7 @@
 +.xundupdf.com
 +.xunfan.net
 +.xunfang.com
++.xunfeihealthcare.com
 +.xunfeivr.com
 +.xunfeixxj.com
 +.xungejiang.com
@@ -101185,6 +101196,7 @@
 +.yonjan.com
 +.yonkersz.com
 +.yonlive.com
++.yonsuite.com
 +.yonthin.com
 +.yonyou.com
 +.yonyouaud.com
@@ -102459,6 +102471,7 @@
 +.yundangnet.com
 +.yundaomen.com
 +.yundasys.com
++.yundeeiot.com
 +.yundianseo.com
 +.yundiantech.com
 +.yundingdun.com

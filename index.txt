@@ -1043,6 +1043,7 @@ geosite/khanacademy.txt
 geosite/kick.txt
 geosite/kindle.txt
 geosite/kindle4rss.txt
+geosite/kingdee.txt
 geosite/kingkonglive.txt
 geosite/kingsoft.txt
 geosite/kinopoisk.txt
@@ -1231,6 +1232,7 @@ geosite/nexitally.txt
 geosite/nexo.txt
 geosite/nexon.txt
 geosite/nexusmods.txt
+geosite/nfnews.txt
 geosite/nga.txt
 geosite/nginx.txt
 geosite/ngrok.txt
@@ -1755,6 +1757,7 @@ geosite/xiaoyuzhou.txt
 geosite/ximalaya.txt
 geosite/xingkongwuxianmedia.txt
 geosite/xingrz.txt
+geosite/xinhua.txt
 geosite/xnxx.txt
 geosite/xtom.txt
 geosite/xueersi.txt

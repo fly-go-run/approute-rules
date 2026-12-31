@@ -201,6 +201,7 @@
 +.adobetechcommdemo.com
 +.adobexdplatform.com
 +.adsadvisor.io
++.adsbygoogle.com
 +.adsense.com
 +.adsensecustomsearchads.com
 +.adsenseformobileapps.com
@@ -3536,6 +3537,7 @@
 +.googlefiber.com
 +.googlefiber.net
 +.googlefinland.com
++.googlegroups.com
 +.googlemail.com
 +.googlemaps.com
 +.googleoptimize-cn.com
