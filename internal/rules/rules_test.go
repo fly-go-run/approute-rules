@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fly-go-run/approute-rules/internal/dlc"
+	"github.com/fly-go-run/rabbo-rules/internal/dlc"
 )
 
 func TestDomainLines(t *testing.T) {

@@ -1,4 +1,4 @@
-approute-rules: data sources and notices
+rabbo-rules: data sources and notices
 
 The rule sets in the geosite/ and geoip/ directories of the release branch are compiled
 from the sources below. The compiler (cmd/rulegen) is MIT licensed, see LICENSE.

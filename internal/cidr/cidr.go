@@ -21,7 +21,7 @@ import (
 // multicast and reserved, unspecified and loopback IPv6, ULA, link-local and
 // multicast IPv6). It is the rule set behind the built-in `RULE-SET,geoip-private,
 // DIRECT`, so it keeps 100.64.0.0/10 (carrier NAT, also used by tailnets) and
-// 198.18.0.0/15 (benchmarking) direct as before. AppRoute's local-network exception
+// 198.18.0.0/15 (benchmarking) direct as before. Rabbo's local-network exception
 // is a separate, narrower check in the app and is not derived from this list.
 func Private() []netip.Prefix {
 	return mustPrefixes(

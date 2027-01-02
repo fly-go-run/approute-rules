@@ -1,4 +1,4 @@
-// rulegen fetches the upstream rule data and compiles AppRoute's rule sets.
+// rulegen fetches the upstream rule data and compiles Rabbo's rule sets.
 //
 //	rulegen fetch -work DIR
 //	rulegen build -work DIR -out DIR [-prev DIR]
@@ -20,10 +20,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/fly-go-run/approute-rules/internal/cidr"
-	"github.com/fly-go-run/approute-rules/internal/dlc"
-	"github.com/fly-go-run/approute-rules/internal/dnsmasq"
-	"github.com/fly-go-run/approute-rules/internal/rules"
+	"github.com/fly-go-run/rabbo-rules/internal/cidr"
+	"github.com/fly-go-run/rabbo-rules/internal/dlc"
+	"github.com/fly-go-run/rabbo-rules/internal/dnsmasq"
+	"github.com/fly-go-run/rabbo-rules/internal/rules"
 )
 
 const (

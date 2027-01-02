@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/fly-go-run/approute-rules/internal/rules"
+	"github.com/fly-go-run/rabbo-rules/internal/rules"
 )
 
 func writeFixture(t *testing.T, work string) {

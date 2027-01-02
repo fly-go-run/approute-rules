@@ -1,6 +1,6 @@
-# approute-rules
+# rabbo-rules
 
-[AppRoute](https://github.com/fly-go-run/AppRoute) 内置规则集的数据仓库。每天从许可证清楚的上游自动编译，发布到 `release` 分支。`main` 分支放编译器和构建脚本。
+[Rabbo](https://github.com/fly-go-run/Rabbo) 内置规则集的数据仓库。每天从许可证清楚的上游自动编译，发布到 `release` 分支。`main` 分支放编译器和构建脚本。
 
 ## 数据来源
 
@@ -31,11 +31,11 @@
 ## 下载地址
 
 ```
-https://github.com/fly-go-run/approute-rules/raw/release/geosite/<name>.txt
-https://github.com/fly-go-run/approute-rules/raw/release/geoip/<name>.txt
+https://github.com/fly-go-run/rabbo-rules/raw/release/geosite/<name>.txt
+https://github.com/fly-go-run/rabbo-rules/raw/release/geoip/<name>.txt
 ```
 
-例如 `https://github.com/fly-go-run/approute-rules/raw/release/geosite/cn.txt`。`release` 分支还有 `NOTICE`、`index.txt` 和 `report.txt`（各集合条目数、跳过数、上游版本）。
+例如 `https://github.com/fly-go-run/rabbo-rules/raw/release/geosite/cn.txt`。`release` 分支还有 `NOTICE`、`index.txt` 和 `report.txt`（各集合条目数、跳过数、上游版本）。
 
 ## 构建
 

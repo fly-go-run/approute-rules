@@ -1,4 +1,4 @@
-// Package rules compiles every geosite / geoip rule-set file AppRoute publishes,
+// Package rules compiles every geosite / geoip rule-set file Rabbo publishes,
 // validates them and writes them together with an index and a build report.
 package rules
 
@@ -13,11 +13,11 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/fly-go-run/approute-rules/internal/cidr"
-	"github.com/fly-go-run/approute-rules/internal/dlc"
+	"github.com/fly-go-run/rabbo-rules/internal/cidr"
+	"github.com/fly-go-run/rabbo-rules/internal/dlc"
 )
 
-// GeositeSets are the v2fly lists AppRoute's built-in profile uses. Every other v2fly list
+// GeositeSets are the v2fly lists Rabbo's built-in profile uses. Every other v2fly list
 // is published too, but the build only fails for these when they come out empty.
 var GeositeSets = []string{
 	"private", "category-ai-cn", "category-ai-!cn", "youtube", "netflix", "disney", "hbo",
@@ -363,7 +363,7 @@ type Versions struct {
 // Report is the human-readable build summary.
 func Report(files []File, skips []Skip, prev map[string]int, v Versions) string {
 	var b strings.Builder
-	b.WriteString("approute-rules build report\n\nupstream\n")
+	b.WriteString("rabbo-rules build report\n\nupstream\n")
 	fmt.Fprintf(&b, "  v2fly/domain-list-community  commit %s\n", orUnknown(v.V2flyCommit))
 	for _, r := range v.Registries {
 		fmt.Fprintf(&b, "  %s delegated file  serial %s  end date %s\n", r.Name, orUnknown(r.Serial), orUnknown(r.EndDate))
